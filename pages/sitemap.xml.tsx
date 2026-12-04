@@ -3,7 +3,6 @@ import { lastModForPath } from "../lib/contentDates";
 
 const Sitemap = () => null;
 
-const SITE = "https://www.sierraskyeview.com";
 const lm = (path: string) => lastModForPath(path);
 
 const createSitemap = () => {
@@ -189,7 +188,8 @@ const createSitemap = () => {
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {
   const sitemap = createSitemap();
 
-  res.setHeader("Content-Type", "text/xml");
+  res.setHeader("Content-Type", "text/xml; charset=utf-8");
+  res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
   res.write(sitemap);
   res.end();
 

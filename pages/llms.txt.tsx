@@ -21,11 +21,22 @@ const buildLlmsTxt = () => `
 ## Primary pages
 - ${SITE}/ : New construction buyer representation at Sierra at Skyeview
 - ${SITE}/floor-plans : Floor plans and availability overview
+- ${SITE}/model-1602 : Residence 1602 (1,602 sq ft, 3 bed, 2.5 bath)
+- ${SITE}/model-1708 : Residence 1708 (1,708 sq ft, 3-4 bed, 2.5 bath)
+- ${SITE}/model-1965 : Residence 1965 (1,965 sq ft, 3-5 bed, 2.5-3 bath)
 - ${SITE}/quick-move-in : Quick move-in inventory
+- ${SITE}/new-build-homes : New construction buying guide
 - ${SITE}/community : Skye Canyon community guide
-- ${SITE}/qa : Buyer FAQs (pricing, HOA, buyer agent role)
+- ${SITE}/northwest-las-vegas-new-homes : Northwest Las Vegas new homes guide
+- ${SITE}/homes-near-mount-charleston : Homes near Mount Charleston guide
+- ${SITE}/mortgage-calculator : Skye Canyon monthly payment calculator
+- ${SITE}/qa : Buyer FAQs (pricing, HOA, SID 609/610, buyer agent role)
+- ${SITE}/services : Independent buyer representation services
 - ${SITE}/sell-your-home-to-buy-at-sierra-skyeview : Sell current home to buy at Sierra at Skyeview
+- ${SITE}/reviews : Client reviews on Realtor.com and Zillow
+- ${SITE}/blog : Buyer blog and guides
 - ${SITE}/about : About Dr. Jan Duffy, buyer's agent
+- ${SITE}/contact : Contact Dr. Jan Duffy and schedule a tour
 
 ## Skye Canyon facts (retrieved 2026-11-20; sources on the home page)
 - Skye Canyon: 1,000-acre master plan at U.S. 95 and Skye Canyon Park Drive, ZIP 89166, planned for 6,500 homes (skyecanyon.com/facts).
@@ -43,6 +54,7 @@ See ${SITE}/robots.txt for AI crawler allowlist.
 
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {
   res.setHeader("Content-Type", "text/plain; charset=utf-8");
+  res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
   res.write(buildLlmsTxt());
   res.end();
   return { props: {} };
