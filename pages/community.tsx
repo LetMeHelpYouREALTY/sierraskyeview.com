@@ -211,7 +211,7 @@ const Community: NextPage = () => {
                 Proximity to Mount Charleston and Outdoor Recreation
               </h3>
               <p className="text-lg text-gray-700 mb-6">
-                Skye Canyon's location in Northwest Las Vegas provides easy access to Mount Charleston, located just 30 minutes away in the Spring Mountains. This proximity offers year-round outdoor recreation including hiking on over 60 miles of trails, winter skiing and snowboarding at the Las Vegas Ski & Snowboard Resort, camping, picnicking, and wildlife viewing. The ability to escape to mountain recreation while maintaining Las Vegas convenience creates a lifestyle that's increasingly sought after by homebuyers. This combination of elevated living, mountain proximity, and Las Vegas access makes Skye Canyon an exceptional choice for buyers seeking a unique lifestyle in Northwest Las Vegas.
+                Skye Canyon's location in Northwest Las Vegas provides easy access to <Link href="/homes-near-mount-charleston" className="text-blue-600 hover:text-blue-700 underline">Mount Charleston</Link>, located just 30 minutes away in the Spring Mountains. This proximity offers year-round outdoor recreation including hiking on over 60 miles of trails, winter skiing and snowboarding at the Las Vegas Ski & Snowboard Resort, camping, picnicking, and wildlife viewing. The ability to escape to mountain recreation while maintaining Las Vegas convenience creates a lifestyle that's increasingly sought after by homebuyers. This combination of elevated living, mountain proximity, and Las Vegas access makes Skye Canyon an exceptional choice for buyers seeking a unique lifestyle in Northwest Las Vegas.
               </p>
             </div>
           </div>
