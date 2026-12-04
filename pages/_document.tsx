@@ -94,16 +94,56 @@ const REAL_ESTATE_AGENT_SCHEMA = {
     "itemListElement": [
       {
         "@type": "Offer",
+        "url": `${SITE_URL}/model-1602`,
+        "price": "421990",
+        "priceCurrency": "USD",
         "itemOffered": {
-          "@type": "House",
-          "name": "1,602 sq ft Homes",
-          "floorSize": "1602 sq ft",
-          "numberOfRooms": "3 bedrooms, 2.5 bathrooms",
-          "offers": {
-            "@type": "Offer",
-            "price": "421990",
-            "priceCurrency": "USD"
-          }
+          "@type": "SingleFamilyResidence",
+          "name": "Sierra at Skyeview Residence 1602",
+          "url": `${SITE_URL}/model-1602`,
+          "floorSize": {
+            "@type": "QuantitativeValue",
+            "value": 1602,
+            "unitCode": "FTK"
+          },
+          "numberOfBedrooms": 3,
+          "numberOfBathroomsTotal": 2.5
+        }
+      },
+      {
+        "@type": "Offer",
+        "url": `${SITE_URL}/model-1708`,
+        "price": "436990",
+        "priceCurrency": "USD",
+        "itemOffered": {
+          "@type": "SingleFamilyResidence",
+          "name": "Sierra at Skyeview Residence 1708",
+          "url": `${SITE_URL}/model-1708`,
+          "floorSize": {
+            "@type": "QuantitativeValue",
+            "value": 1708,
+            "unitCode": "FTK"
+          },
+          "numberOfBedrooms": 3,
+          "numberOfBathroomsTotal": 2.5
+        }
+      },
+      {
+        "@type": "Offer",
+        "url": `${SITE_URL}/model-1965`,
+        "price": "456990",
+        "priceCurrency": "USD",
+        "itemOffered": {
+          "@type": "SingleFamilyResidence",
+          "name": "Sierra at Skyeview Residence 1965",
+          "url": `${SITE_URL}/model-1965`,
+          "floorSize": {
+            "@type": "QuantitativeValue",
+            "value": 1965,
+            "unitCode": "FTK"
+          },
+          "numberOfBedrooms": 3,
+          "numberOfBathroomsTotal": 2.5
         }
       }
     ]
@@ -139,11 +179,12 @@ class MyDocument extends Document {
         <Head>
           <meta charSet="utf-8" />
           <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
           <meta name="robots" content="index, follow" />
-          <link rel="icon" href="/favicon.ico" sizes="48x48" />
-          <link rel="icon" type="image/png" sizes="32x32" href="/headshot-32.png" />
-          <link rel="apple-touch-icon" href="/headshot-180.png" />
+          <link rel="icon" href="/favicon.ico" sizes="any" />
+          <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+          <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+          <link rel="icon" type="image/png" sizes="144x144" href="/favicon-144x144.png" />
+          <link rel="apple-touch-icon" sizes="180x180" href="/headshot-180.png" />
           <link rel="sitemap" type="application/xml" href="https://www.sierraskyeview.com/sitemap.xml" />
           
           {/* Google Search Console Verification */}
@@ -208,22 +249,7 @@ class MyDocument extends Document {
           />
           */}
           
-          <meta
-            name="description"
-            content="New construction at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas (89166). Buyer representation from Dr. Jan Duffy, Nevada REALTOR."
-          />
           <meta property="og:site_name" content="Sierra at Skyeview Homes" />
-          <meta
-            property="og:description"
-            content="Sierra at Skyeview Homes for sale in Northwest Las Vegas. New construction homes located in Skye Canyon near Mount Charleston with expert guidance from Dr. Jan Duffy."
-          />
-          <meta property="og:title" content="Sierra at Skyeview Homes - New Construction Northwest Las Vegas" />
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Sierra at Skyeview Homes - New Construction Northwest Las Vegas" />
-          <meta
-            name="twitter:description"
-            content="Sierra at Skyeview Homes for sale in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. Buyer's Agent representation from Dr. Jan Duffy."
-          />
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_SCHEMA) }}
