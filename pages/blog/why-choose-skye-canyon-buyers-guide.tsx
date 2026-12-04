@@ -264,6 +264,14 @@ const BlogPost: NextPage = () => {
                 <h3 className="font-bold text-white mb-2">The Buyer's Agent Advantage</h3>
                 <p className="text-gray-300 text-sm">Learn why independent representation is crucial for new construction buyers.</p>
               </Link>
+              <Link href="/blog/understanding-hoa-fees-what-to-know" className="block p-4 border border-gray-700 rounded-lg hover:shadow-md transition-shadow bg-gray-800">
+                <h3 className="font-bold text-white mb-2">Understanding HOA Fees: What to Know Before Buying</h3>
+                <p className="text-gray-300 text-sm">Learn what Skye Canyon master association dues and SID charges cover.</p>
+              </Link>
+              <Link href="/blog/new-construction-vs-resale-which-right-for-you" className="block p-4 border border-gray-700 rounded-lg hover:shadow-md transition-shadow bg-gray-800">
+                <h3 className="font-bold text-white mb-2">New Construction vs. Resale: Which is Right for You?</h3>
+                <p className="text-gray-300 text-sm">Compare new construction at Sierra at Skyeview with Skye Canyon resales.</p>
+              </Link>
             </div>
           </div>
         </article>
@@ -275,7 +283,7 @@ const BlogPost: NextPage = () => {
       <footer className="bg-gray-900 text-white py-12 mt-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
+            <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
               <div className="flex items-center justify-center gap-4">
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>

@@ -122,9 +122,15 @@ const Home: NextPage = () => {
                 Across all of Skye Canyon, new and resale homes closed at a $535,000 median over the 12 months to September 18, 2026.
               </p>
               <ul className="space-y-3 text-stone-700">
-                <li><strong className="text-stone-900">Residence 1602:</strong> 1,602 sq ft, 3 bedrooms, 2.5 baths, from $421,990</li>
-                <li><strong className="text-stone-900">Residence 1708:</strong> 1,708 sq ft, 3 to 4 bedrooms, 2.5 baths, from $436,990</li>
-                <li><strong className="text-stone-900">Residence 1965:</strong> 1,965 sq ft, 3 to 5 bedrooms, 2.5 to 3 baths, from $456,990</li>
+                <li>
+                  <Link href="/model-1602" className="underline hover:text-stone-950 font-semibold text-stone-900">Residence 1602</Link>: 1,602 sq ft, 3 bedrooms, 2.5 baths, from $421,990
+                </li>
+                <li>
+                  <Link href="/model-1708" className="underline hover:text-stone-950 font-semibold text-stone-900">Residence 1708</Link>: 1,708 sq ft, 3 to 4 bedrooms, 2.5 baths, from $436,990
+                </li>
+                <li>
+                  <Link href="/model-1965" className="underline hover:text-stone-950 font-semibold text-stone-900">Residence 1965</Link>: 1,965 sq ft, 3 to 5 bedrooms, 2.5 to 3 baths, from $456,990
+                </li>
               </ul>
               <p className="text-sm text-stone-500 mt-4">
                 Source: Century Communities Sierra at Skyeview page, read November 20, 2026. Prices change with lot,
@@ -176,8 +182,10 @@ const Home: NextPage = () => {
                 Drive times: Nevada Real Estate Group road model, updated November 1, 2026. Route 157 distance: Nevada
                 Real Estate Group, updated November 15, 2026.
               </p>
-              <div className="mt-8">
+              <div className="mt-8 flex flex-wrap gap-4 items-center">
                 <BookButton campaign={CAMPAIGN} medium="location">Tour Skye Canyon with Dr. Jan</BookButton>
+                <Link href="/homes-near-mount-charleston" className="lux-btn-outline">Homes near Mount Charleston</Link>
+                <Link href="/northwest-las-vegas-new-homes" className="text-sm underline text-stone-700 hover:text-stone-950">Northwest Las Vegas new homes</Link>
               </div>
             </div>
           </div>
@@ -237,8 +245,12 @@ const Home: NextPage = () => {
               <li><strong className="text-stone-900">Lot review.</strong> Lot premium, orientation, and whether the parcel sits in SID 609 or 610.</li>
               <li><strong className="text-stone-900">Incentives.</strong> Which builder incentive fits your loan, and what it costs you in price.</li>
               <li><strong className="text-stone-900">Walk-throughs.</strong> Construction and final walk-throughs with you, and the punch list.</li>
-              <li className="pt-2">
+              <li className="pt-2 flex flex-wrap gap-4 items-center">
                 <BookButton campaign={CAMPAIGN} medium="services">Book a buyer consultation</BookButton>
+                <Link href="/services" className="lux-btn-outline">Full buyer services</Link>
+              </li>
+              <li className="text-sm text-stone-600">
+                Also explore our <Link href="/new-build-homes" className="underline hover:text-stone-900">new construction process guide</Link> and <Link href="/reviews" className="underline hover:text-stone-900">client reviews on Realtor.com and Zillow</Link>.
               </li>
             </ul>
           </div>

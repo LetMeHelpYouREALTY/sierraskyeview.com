@@ -211,10 +211,10 @@ const Blog: NextPage = () => {
         <section className="py-16 bg-blue-50">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Ready to Start Your Home Buying Journey?
+              Explore More Sierra at Skyeview Buyer Resources
             </h2>
-            <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-              Get expert guidance from Dr. Jan Duffy and discover why so many homebuyers choose her for their new construction needs at Sierra at Skyeview Homes.
+            <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
+              Compare <Link href="/floor-plans" className="text-blue-700 underline">Residence 1602, 1708, and 1965 floor plans</Link>, learn how to <Link href="/sell-your-home-to-buy-at-sierra-skyeview" className="text-blue-700 underline">sell your current home to buy at Sierra at Skyeview</Link>, or explore <Link href="/homes-near-mount-charleston" className="text-blue-700 underline">homes near Mount Charleston</Link> and <Link href="/northwest-las-vegas-new-homes" className="text-blue-700 underline">Northwest Las Vegas new homes</Link>.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:7029034687" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors min-h-[44px] inline-flex items-center justify-center">
@@ -282,7 +282,7 @@ const Blog: NextPage = () => {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
+            <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
               <div className="flex items-center justify-center gap-4">
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>

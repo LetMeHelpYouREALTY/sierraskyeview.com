@@ -6,8 +6,8 @@ import Image from "next/image";
 
 import { HomesForSaleNearYou } from "../components/standard";
 const MortgageCalculator: NextPage = () => {
-  const [homePrice, setHomePrice] = useState(419990);
-  const [downPayment, setDownPayment] = useState(83998);
+  const [homePrice, setHomePrice] = useState(421990);
+  const [downPayment, setDownPayment] = useState(84398);
   const [loanTerm, setLoanTerm] = useState(30);
   const [interestRate, setInterestRate] = useState(7.5);
   const [propertyTax, setPropertyTax] = useState(0.6);
@@ -316,6 +316,35 @@ const MortgageCalculator: NextPage = () => {
           </div>
         </section>
 
+        {/* Skye Canyon Monthly Payment Factors */}
+        <section className="py-14 bg-gray-50">
+          <div className="max-w-4xl mx-auto px-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+              What Goes Into a Skye Canyon Monthly Payment Beyond Principal &amp; Interest
+            </h2>
+            <div className="grid md:grid-cols-3 gap-6 text-gray-700 text-sm leading-relaxed">
+              <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                <h3 className="font-bold text-gray-900 text-base mb-2">Base Price vs. Final Contract</h3>
+                <p>
+                  Century Communities base pricing starts at $421,990 for <Link href="/model-1602" className="text-blue-600 underline">Residence 1602</Link>, $436,990 for <Link href="/model-1708" className="text-blue-600 underline">Residence 1708</Link>, and $456,990 for <Link href="/model-1965" className="text-blue-600 underline">Residence 1965</Link> (read November 20, 2026). Always plug your total contract price—including lot premium and structural options—into the calculator.
+                </p>
+              </div>
+              <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                <h3 className="font-bold text-gray-900 text-base mb-2">Skye Canyon HOA &amp; SID 609/610</h3>
+                <p>
+                  Every Skye Canyon home pays the master association for Skye Canyon Park, Skye Center, and Skye Fitness. Some parcels also carry City of Las Vegas Special Improvement District 609 or 610 assessments (final payments 2047–2048). See our <Link href="/blog/understanding-hoa-fees-what-to-know" className="text-blue-600 underline">Skye Canyon HOA guide</Link> and check the lot&apos;s exact assessment before writing an offer.
+                </p>
+              </div>
+              <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                <h3 className="font-bold text-gray-900 text-base mb-2">Builder Incentives vs. Outside Quotes</h3>
+                <p>
+                  Preferred-lender rate buydowns and closing credits can lower your monthly payment, but comparing an outside loan estimate side-by-side confirms the real net cost. Planning to sell first? See <Link href="/sell-your-home-to-buy-at-sierra-skyeview" className="text-blue-600 underline">how sell-to-buy timing works</Link>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Home Search Floor Plan Link */}
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-4 text-center">
@@ -413,7 +442,7 @@ const MortgageCalculator: NextPage = () => {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
+            <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
               <div className="flex items-center justify-center gap-4">
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>

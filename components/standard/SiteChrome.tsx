@@ -46,7 +46,7 @@ export function SiteHeader({ campaign }: { campaign: string }) {
 export function SiteFooter() {
   return (
     <footer className="bg-stone-900 text-stone-300 py-14">
-      <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+      <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-10">
         <div>
           <div className="flex items-center gap-3 mb-4">
             <Image src="/headshot-32.png" alt="Dr. Jan Duffy" width={32} height={32} className="rounded-full" />
@@ -60,22 +60,39 @@ export function SiteFooter() {
             <br />
             <a href={`tel:${PHONE_TEL}`} className="text-white">{PHONE_DISPLAY}</a>
           </p>
+          <p className="mt-3 text-xs text-stone-400">Hours: Monday to Sunday, 10:00 AM to 6:00 PM</p>
         </div>
         <div>
-          <p className="text-white font-medium mb-3">Explore</p>
+          <p className="text-white font-medium mb-3">Homes &amp; Floor Plans</p>
           <ul className="space-y-2 text-sm">
-            {NAV.map((n) => (
-              <li key={n.href}>
-                <Link href={n.href} className="hover:text-white">{n.label}</Link>
-              </li>
-            ))}
-            <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
-            <li><Link href="/mortgage-calculator" className="hover:text-white">Mortgage calculator</Link></li>
+            <li><Link href="/floor-plans" className="hover:text-white">Compare Floor Plans</Link></li>
+            <li><Link href="/model-1602" className="hover:text-white">Residence 1602 (1,602 sq ft)</Link></li>
+            <li><Link href="/model-1708" className="hover:text-white">Residence 1708 (1,708 sq ft)</Link></li>
+            <li><Link href="/model-1965" className="hover:text-white">Residence 1965 (1,965 sq ft)</Link></li>
+            <li><Link href="/quick-move-in" className="hover:text-white">Quick Move-In Homes</Link></li>
+            <li><Link href="/new-build-homes" className="hover:text-white">New Construction Guide</Link></li>
           </ul>
         </div>
         <div>
-          <p className="text-white font-medium mb-3">Hours</p>
-          <p className="text-sm">Monday to Sunday, 10:00 AM to 6:00 PM</p>
+          <p className="text-white font-medium mb-3">Area &amp; Buyer Guides</p>
+          <ul className="space-y-2 text-sm">
+            <li><Link href="/community" className="hover:text-white">Skye Canyon Guide</Link></li>
+            <li><Link href="/northwest-las-vegas-new-homes" className="hover:text-white">Northwest Las Vegas New Homes</Link></li>
+            <li><Link href="/homes-near-mount-charleston" className="hover:text-white">Homes Near Mount Charleston</Link></li>
+            <li><Link href="/mortgage-calculator" className="hover:text-white">Mortgage Calculator</Link></li>
+            <li><Link href="/blog" className="hover:text-white">Buyer Blog &amp; Articles</Link></li>
+            <li><Link href="/qa" className="hover:text-white">Buyer Q&amp;A</Link></li>
+          </ul>
+        </div>
+        <div>
+          <p className="text-white font-medium mb-3">Work With Dr. Jan</p>
+          <ul className="space-y-2 text-sm">
+            <li><Link href="/services" className="hover:text-white">Buyer Representation Services</Link></li>
+            <li><Link href="/sell-your-home-to-buy-at-sierra-skyeview" className="hover:text-white">Sell Your Home to Buy at Sierra</Link></li>
+            <li><Link href="/reviews" className="hover:text-white">Client Reviews</Link></li>
+            <li><Link href="/about" className="hover:text-white">About Dr. Jan Duffy</Link></li>
+            <li><Link href="/contact" className="hover:text-white">Contact &amp; Tour Scheduling</Link></li>
+          </ul>
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-4 mt-10 pt-8 border-t border-stone-800 text-center text-sm text-stone-400 space-y-3">
