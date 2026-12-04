@@ -3,10 +3,24 @@ import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
-import { CENTURY_COMMUNITIES_SELLER, PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
+import { CENTURY_COMMUNITIES_SELLER } from "../lib/schemaIds";
 
-import { HomesForSaleNearYou } from "../components/standard";
+import { HomesForSaleNearYou, QABlock } from "../components/standard";
+
+const MODEL_1708_QA = [
+  {
+    q: "What makes 1,708 sq ft homes different from other floor plans?",
+    a: "1,708 sq ft homes add square footage versus the 1,602 plan—extra room for a home office, flex space, or storage. They feature premium finishes and smart home technology.",
+  },
+  {
+    q: "Are there quick move-in 1,708 sq ft homes available?",
+    a: "Yes, 1,708 sq ft quick move-in homes may be available on a rolling basis. Dr. Jan Duffy tracks each release and can help you find available homes with immediate occupancy or preferred delivery dates.",
+  },
+  {
+    q: "How does Dr. Jan Duffy help with 1,708 sq ft home purchases?",
+    a: "Dr. Jan represents the buyer—not the builder. She provides unbiased guidance, negotiates incentives, surfaces lot premiums and delivery dates not published on public portals, and manages the build process through closing to protect your investment.",
+  },
+];
 const Model1708: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -73,46 +87,6 @@ const Model1708: NextPage = () => {
             })
           }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
-        {/* FAQ Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "What makes 1,708 sq ft homes different from other floor plans?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "1,708 sq ft homes add square footage versus the 1,602 plan—extra room for a home office, flex space, or storage. They feature premium finishes and smart home technology."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "Are there quick move-in 1,708 sq ft homes available?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, 1,708 sq ft quick move-in homes may be available. Dr. Jan Duffy tracks each release and can help you find available homes with immediate occupancy or preferred delivery dates."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How does Dr. Jan Duffy help with 1,708 sq ft home purchases?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Dr. Jan represents the buyer—not the builder. She provides unbiased guidance, negotiates incentives, surfaces lot premiums and delivery dates not published on public portals, and manages the build process through closing to protect your investment."
-                  }
-                }
-              ]
-            })
-          }}
-        />
         {/* Product Schema for SEO */}
         <script
           type="application/ld+json"
@@ -122,6 +96,8 @@ const Model1708: NextPage = () => {
               "@type": "Product",
               "name": "1,708 sq ft Homes at Sierra at Skyeview",
               "description": "New construction 1,708 sq ft homes for sale at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas. 3 bedrooms, 2.5 bathrooms, starting at $436,990 (Century Communities pricing as of October 26, 2026; subject to change).",
+              "image": "https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg",
+              "url": "https://www.sierraskyeview.com/model-1708",
               "brand": {
                 "@type": "Brand",
                 "name": "Sierra at Skyeview"
@@ -132,18 +108,6 @@ const Model1708: NextPage = () => {
                 "lowPrice": "436990",
                 "availability": "https://schema.org/InStock",
                 "seller": CENTURY_COMMUNITIES_SELLER
-              },
-              "areaServed": SIERRA_AT_SKYEVIEW_AREA_SERVED,
-              "location": {
-                "@type": "Place",
-                "name": "Sierra at Skyeview",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Las Vegas",
-                  "addressRegion": "NV",
-                  "postalCode": "89166",
-                  "addressCountry": "US"
-                }
               }
             })
           }}
@@ -352,6 +316,8 @@ const Model1708: NextPage = () => {
             </div>
           </div>
         </section>
+
+        <QABlock items={MODEL_1708_QA} campaign="model-1708" heading="Questions buyers ask about Residence 1708" />
 
         {/* Contact CTA - Compact */}
         <section className="py-10 bg-gradient-to-r from-red-600 to-red-700 text-white">

@@ -28,6 +28,10 @@ const BlogPost: NextPage = () => {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you"
+              },
               "headline": "New Construction vs. Resale: Which is Right for You?",
               "description": "Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget.",
               "image": "https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg",
@@ -38,14 +42,29 @@ const BlogPost: NextPage = () => {
               },
               "publisher": {
                 "@type": "Organization",
+                "@id": "https://www.sierraskyeview.com/#organization",
                 "name": "Sierra at Skyeview Homes",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://www.sierraskyeview.com/favicon.ico"
+                  "url": "https://www.sierraskyeview.com/headshot-180.png"
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-10-17"
+              "dateModified": "2026-12-04"
+            })
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sierraskyeview.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.sierraskyeview.com/blog" },
+                { "@type": "ListItem", "position": 3, "name": "New Construction vs. Resale", "item": "https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" }
+              ]
             })
           }}
         />

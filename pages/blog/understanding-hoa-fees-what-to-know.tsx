@@ -28,6 +28,10 @@ const BlogPost: NextPage = () => {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know"
+              },
               "headline": "Understanding HOA Fees: What to Know Before Buying",
               "description": "A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect.",
               "image": "https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg",
@@ -38,14 +42,29 @@ const BlogPost: NextPage = () => {
               },
               "publisher": {
                 "@type": "Organization",
+                "@id": "https://www.sierraskyeview.com/#organization",
                 "name": "Sierra at Skyeview Homes",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://www.sierraskyeview.com/favicon.ico"
+                  "url": "https://www.sierraskyeview.com/headshot-180.png"
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-10-17"
+              "dateModified": "2026-12-04"
+            })
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sierraskyeview.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.sierraskyeview.com/blog" },
+                { "@type": "ListItem", "position": 3, "name": "Understanding HOA Fees", "item": "https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" }
+              ]
             })
           }}
         />

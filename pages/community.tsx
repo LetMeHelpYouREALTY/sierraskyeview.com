@@ -3,9 +3,23 @@ import Head from "next/head";
 import Link from "next/link";
 import { useState } from "react";
 import Image from "next/image";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
-import { AreaFacts, DrJanTake, HomesForSaleNearYou } from "../components/standard";
+import { AreaFacts, DrJanTake, HomesForSaleNearYou, QABlock } from "../components/standard";
+
+const COMMUNITY_QA = [
+  {
+    q: "What makes Skye Canyon a distinct master-planned community for new construction?",
+    a: "Skye Canyon is a 1,700-acre master-planned community in Northwest Las Vegas offering Skye Canyon Park, the Skye Center, Skye Fitness, parks, trails, neighborhood schools, and community programming. Located at 3,000+ foot elevation with cooler temperatures and mountain views, Sierra at Skyeview Homes offers new two-story construction inside Skye Canyon.",
+  },
+  {
+    q: "What amenities are available in Skye Canyon?",
+    a: "Skye Canyon features Skye Canyon Park, the Skye Center clubhouse, Skye Fitness, walking and biking trails, sports courts, splash pads, and nearby shopping at Skye Canyon Marketplace.",
+  },
+  {
+    q: "How does Dr. Jan Duffy help buyers evaluate Skye Canyon neighborhoods?",
+    a: "Dr. Jan Duffy provides independent buyer representation, reviewing master-plan HOA budgets, lot-specific Special Improvement District (SID 609/610) assessments, comparable Skye Canyon resales, and builder contract terms before you write an offer.",
+  },
+];
 const Community: NextPage = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const amenities = [
@@ -62,48 +76,6 @@ const Community: NextPage = () => {
                   "position": 2,
                   "name": "Skye Canyon Community",
                   "item": "https://www.sierraskyeview.com/community"
-                }
-              ]
-            })
-          }}
-        />
-        
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
-        
-        {/* FAQ Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "What makes Skye Canyon a great community for new construction homes?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Skye Canyon is a 1,700-acre master-planned community in Northwest Las Vegas offering comprehensive amenities, parks, trails, neighborhood schools, and community programming. Located at 3,000+ foot elevation with cooler temperatures and mountain views, Skye Canyon provides a unique lifestyle opportunity. Sierra at Skyeview Homes within Skye Canyon offers new construction homes with access to all these community benefits."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What amenities are available in Skye Canyon?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Skye Canyon features recreation centers, fitness facilities, parks, walking trails, sports courts, splash pads, and neighborhood schools. The master-planned community is designed to enhance quality of life with comprehensive amenities that support active living, recreation, and community engagement."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How does Dr. Jan Duffy help buyers understand Skye Canyon community benefits?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Dr. Jan Duffy provides expert realtor service when buying a new home, including comprehensive guidance on Skye Canyon community benefits, amenities, schools, and lifestyle advantages. Her expertise helps buyers understand how the master-planned community enhances their investment and quality of life."
-                  }
                 }
               ]
             })
@@ -705,6 +677,8 @@ const Community: NextPage = () => {
             </div>
           </div>
         </section>
+
+        <QABlock items={COMMUNITY_QA} campaign="community" heading="Questions buyers ask about Skye Canyon" />
 
         {/* Call to Action */}
         <section className="py-16 bg-red-600 text-white">

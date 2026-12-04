@@ -3,9 +3,19 @@ import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
-import { HomesForSaleNearYou } from "../components/standard";
+import { HomesForSaleNearYou, QABlock } from "../components/standard";
+
+const QUICK_MOVE_IN_QA = [
+  {
+    q: "Are there quick move-in homes available at Sierra at Skyeview?",
+    a: "Sierra at Skyeview Homes in Skye Canyon releases quick move-in inventory on a rolling basis across the 1,602 sq ft (from $421,990), 1,708 sq ft (from $436,990), and 1,965 sq ft (from $456,990) floor plans. Pricing and availability are subject to change; Dr. Jan Duffy verifies live homesite releases before you visit.",
+  },
+  {
+    q: "How does Dr. Jan Duffy help buyers evaluating quick move-in homes?",
+    a: "Dr. Jan Duffy provides independent buyer representation, checking which upgrades are already installed, verifying lot-specific HOA and SID 609/610 assessments, comparing builder pricing against Skye Canyon resales, and coordinating third-party inspections before closing.",
+  },
+];
 const QuickMoveIn: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -54,38 +64,6 @@ const QuickMoveIn: NextPage = () => {
                   "position": 2,
                   "name": "Quick Move-In Homes",
                   "item": "https://www.sierraskyeview.com/quick-move-in"
-                }
-              ]
-            })
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
-        {/* FAQ Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "Are there quick move-in homes available at Sierra at Skyeview?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, Sierra at Skyeview Homes in Skye Canyon, Northwest Las Vegas, offers quick move-in homes for immediate occupancy. These homes are available in 1,602 sq ft ($421,990), 1,708 sq ft ($436,990), and 1,965 sq ft ($456,990) floor plans. Dr. Jan Duffy tracks availability and helps buyers purchase quick move-in homes with expert buyer representation."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How does Dr. Jan Duffy help buyers find quick move-in homes?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Dr. Jan Duffy provides expert realtor service when buying a new home, including tracking quick move-in availability, helping buyers evaluate homes for immediate occupancy, and negotiating the best terms for quick move-in purchases. Her realtor service when buying a new home ensures buyers get the best value and terms for their quick move-in home purchase."
-                  }
                 }
               ]
             })
@@ -476,14 +454,16 @@ const QuickMoveIn: NextPage = () => {
           </div>
         </section>
 
+        <QABlock items={QUICK_MOVE_IN_QA} campaign="quick-move-in" heading="Questions buyers ask about quick move-in homes" />
+
         {/* Call to Action */}
         <section className="py-16 bg-green-600 text-white">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Don't Miss Out on Quick Move-In Homes!
+              Check Current Quick Move-In Availability at Sierra at Skyeview
             </h2>
             <p className="text-lg mb-8">
-              Quick move-in homes in the Sierra at Skyeview Area are in high demand. Contact Dr. Jan Duffy today to check availability and secure your new home.
+              Contact Dr. Jan Duffy for current Century Communities quick move-in homesites, included upgrades, and estimated closing dates.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:7029034687" className="bg-white text-green-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-colors">

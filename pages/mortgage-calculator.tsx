@@ -54,6 +54,29 @@ const MortgageCalculator: NextPage = () => {
         <meta name="twitter:description" content="Calculate your monthly mortgage payment for Sierra at Skyeview Homes. Free mortgage calculator with expert realtor service when buying a new home." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/mortgage-calculator" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.sierraskyeview.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Mortgage Calculator",
+                  "item": "https://www.sierraskyeview.com/mortgage-calculator"
+                }
+              ]
+            })
+          }}
+        />
       </Head>
 
       {/* Navigation */}

@@ -28,6 +28,10 @@ const BlogPost: NextPage = () => {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://www.sierraskyeview.com/blog/complete-guide-buying-new-construction-las-vegas"
+              },
               "headline": "Complete Guide to Buying New Construction Homes in Las Vegas",
               "description": "Everything you need to know about buying new construction homes in Las Vegas, from lot selection to closing.",
               "image": "https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg",
@@ -38,14 +42,29 @@ const BlogPost: NextPage = () => {
               },
               "publisher": {
                 "@type": "Organization",
+                "@id": "https://www.sierraskyeview.com/#organization",
                 "name": "Sierra at Skyeview Homes",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://www.sierraskyeview.com/favicon.ico"
+                  "url": "https://www.sierraskyeview.com/headshot-180.png"
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-10-26"
+              "dateModified": "2026-12-04"
+            })
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sierraskyeview.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.sierraskyeview.com/blog" },
+                { "@type": "ListItem", "position": 3, "name": "Complete Guide to Buying New Construction", "item": "https://www.sierraskyeview.com/blog/complete-guide-buying-new-construction-las-vegas" }
+              ]
             })
           }}
         />

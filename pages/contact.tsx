@@ -3,9 +3,19 @@ import Head from "next/head";
 import Link from "next/link";
 import { useState } from "react";
 import Image from "next/image";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
-import { HomesForSaleNearYou, MeetDrJan } from "../components/standard";
+import { HomesForSaleNearYou, MeetDrJan, QABlock } from "../components/standard";
+
+const CONTACT_QA = [
+  {
+    q: "How can I contact Dr. Jan Duffy for buyer representation at Sierra at Skyeview?",
+    a: "Call or text Dr. Jan Duffy directly at (702) 903-4687, email DrDuffy@SierraSkyeview.com, or book a consultation online. Office hours are Monday through Friday 9:00 AM to 6:00 PM, Saturday 10:00 AM to 4:00 PM, and Sunday 12:00 PM to 4:00 PM.",
+  },
+  {
+    q: "Where is the Sierra at Skyeview neighborhood located?",
+    a: "Sierra at Skyeview is located at 8925 Vanhoy Creek St., Las Vegas, NV 89166 inside the Skye Canyon master-planned community in Northwest Las Vegas.",
+  },
+];
 const CONTACT_ERROR_MESSAGE =
   "Sorry, something went wrong sending your message. Please call or text Dr. Jan Duffy at (702) 903-4687.";
 
@@ -76,12 +86,6 @@ const Contact: NextPage = () => {
         <meta name="twitter:description" content="Call or email Dr. Jan Duffy for Sierra at Skyeview Homes buyer representation." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/contact" />
-        
-        {/* Contact Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
         {/* Breadcrumb Schema */}
         <script
           type="application/ld+json"
@@ -101,34 +105,6 @@ const Contact: NextPage = () => {
                   "position": 2,
                   "name": "Contact",
                   "item": "https://www.sierraskyeview.com/contact"
-                }
-              ]
-            })
-          }}
-        />
-        {/* FAQ Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "How can I contact Dr. Jan Duffy for realtor service when buying a new home?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "You can contact Dr. Jan Duffy by calling (702) 903-4687 or emailing DrDuffy@SierraSkyeview.com. She provides expert realtor service when buying a new home at Sierra at Skyeview Homes in Skye Canyon, Northwest Las Vegas. Office hours are Monday-Friday 9am-6pm, Saturday 10am-4pm, and Sunday 12pm-4pm."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What is Dr. Jan Duffy's office address?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Dr. Jan Duffy's office is located at 8925 Vanhoy Creek St., Las Vegas, NV 89166. This location serves buyers interested in Sierra at Skyeview Homes in Skye Canyon, Northwest Las Vegas."
-                  }
                 }
               ]
             })
@@ -473,6 +449,8 @@ const Contact: NextPage = () => {
             </div>
           </div>
         </section>
+
+        <QABlock items={CONTACT_QA} campaign="contact" heading="Questions about reaching Dr. Jan" />
 
         {/* Call to Action */}
         <section className="py-16 bg-red-600 text-white">

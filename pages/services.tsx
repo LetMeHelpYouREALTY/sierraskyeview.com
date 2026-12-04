@@ -4,7 +4,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
 import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
 import { HomesForSaleNearYou } from "../components/standard";
 const Services: NextPage = () => {
@@ -116,10 +115,6 @@ const Services: NextPage = () => {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesStructuredData) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
         />
         {/* Breadcrumb Schema */}
         <script

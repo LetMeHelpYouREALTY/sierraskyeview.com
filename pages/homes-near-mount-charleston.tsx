@@ -3,7 +3,6 @@ import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
 import { HomesForSaleNearYou } from "../components/standard";
 const HomesNearMountCharleston: NextPage = () => {
@@ -93,7 +92,6 @@ const HomesNearMountCharleston: NextPage = () => {
         <link rel="canonical" href="https://www.sierraskyeview.com/homes-near-mount-charleston" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }} />
       </Head>
 
       {/* Navigation */}

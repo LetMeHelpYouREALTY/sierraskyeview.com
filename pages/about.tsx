@@ -3,7 +3,6 @@ import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
 import { HomesForSaleNearYou, MeetDrJan } from "../components/standard";
 const About: NextPage = () => {
@@ -37,10 +36,6 @@ const About: NextPage = () => {
         <meta name="twitter:description" content="Meet Dr. Jan Duffy, Buyer's Agent for Sierra at Skyeview Homes in Skye Canyon." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/about" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
         {/* Breadcrumb Schema */}
         <script
           type="application/ld+json"

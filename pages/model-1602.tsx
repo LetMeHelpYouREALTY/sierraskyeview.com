@@ -3,10 +3,24 @@ import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
-import { CENTURY_COMMUNITIES_SELLER, PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
+import { CENTURY_COMMUNITIES_SELLER } from "../lib/schemaIds";
 
-import { HomesForSaleNearYou } from "../components/standard";
+import { HomesForSaleNearYou, QABlock } from "../components/standard";
+
+const MODEL_1602_QA = [
+  {
+    q: "Are there quick move-in 1,602 sq ft homes available?",
+    a: "Yes, 1,602 sq ft quick move-in homes are released on a rolling basis. Dr. Jan Duffy tracks each release to help you reserve the right elevation and delivery date.",
+  },
+  {
+    q: "What features are included in 1,602 sq ft homes?",
+    a: "1,602 sq ft homes include integrated smart home technology, premium finishes, energy-efficient features, and are located at 3,000+ foot elevation in Skye Canyon near Mount Charleston.",
+  },
+  {
+    q: "How does Dr. Jan Duffy help with 1,602 sq ft home purchases?",
+    a: "Dr. Jan represents the buyer—not the builder. She verifies pricing, negotiates incentives, surfaces lot premiums and delivery dates not published on public portals, and stays onsite for walkthroughs to protect your investment.",
+  },
+];
 const Model1602: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -73,46 +87,6 @@ const Model1602: NextPage = () => {
             })
           }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
-        {/* FAQ Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "Are there quick move-in 1,602 sq ft homes available?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, 1,602 sq ft quick move-in homes are available for immediate occupancy. Dr. Jan Duffy tracks each release to help you reserve the right elevation and delivery date."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "What features are included in 1,602 sq ft homes?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "1,602 sq ft homes include integrated smart home technology, premium finishes, energy-efficient features, and are located at 3,000+ foot elevation in Skye Canyon near Mount Charleston."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How does Dr. Jan Duffy help with 1,602 sq ft home purchases?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Dr. Jan represents the buyer—not the builder. She verifies pricing, negotiates incentives, surfaces lot premiums and delivery dates not published on public portals, and stays onsite for walkthroughs to protect your investment."
-                  }
-                }
-              ]
-            })
-          }}
-        />
         {/* Product Schema for SEO */}
         <script
           type="application/ld+json"
@@ -122,6 +96,8 @@ const Model1602: NextPage = () => {
               "@type": "Product",
               "name": "1,602 sq ft Homes at Sierra at Skyeview",
               "description": "New construction 1,602 sq ft homes for sale at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas. 3 bedrooms, 2.5 bathrooms, starting at $421,990 (Century Communities pricing as of October 26, 2026; subject to change).",
+              "image": "https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg",
+              "url": "https://www.sierraskyeview.com/model-1602",
               "brand": {
                 "@type": "Brand",
                 "name": "Sierra at Skyeview"
@@ -132,18 +108,6 @@ const Model1602: NextPage = () => {
                 "lowPrice": "421990",
                 "availability": "https://schema.org/InStock",
                 "seller": CENTURY_COMMUNITIES_SELLER
-              },
-              "areaServed": SIERRA_AT_SKYEVIEW_AREA_SERVED,
-              "location": {
-                "@type": "Place",
-                "name": "Sierra at Skyeview",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Las Vegas",
-                  "addressRegion": "NV",
-                  "postalCode": "89166",
-                  "addressCountry": "US"
-                }
               }
             })
           }}
@@ -359,6 +323,8 @@ const Model1602: NextPage = () => {
             </div>
           </div>
         </section>
+
+        <QABlock items={MODEL_1602_QA} campaign="model-1602" heading="Questions buyers ask about Residence 1602" />
 
         {/* Contact CTA - Compact */}
         <section className="py-10 bg-gradient-to-r from-red-600 to-red-700 text-white">

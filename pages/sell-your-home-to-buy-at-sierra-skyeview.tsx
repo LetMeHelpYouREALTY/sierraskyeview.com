@@ -1,7 +1,7 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import Link from "next/link";
-import { PAGE_AGENT_REFERENCE, SITE_URL } from "../lib/schemaIds";
+import { SITE_URL } from "../lib/schemaIds";
 import { HomesForSaleNearYou } from "../components/standard";
 const LISTING_CONSULTATION_BASE =
   "https://calendly.com/drjanduffy/listing-consultation?utm_source=sierraskyeview.com&utm_medium=website&utm_content=";
@@ -38,7 +38,26 @@ const SellToBuySierra: NextPage = () => {
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": `${SITE_URL}/`
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Sell Your Home to Buy at Sierra at Skyeview",
+                  "item": `${SITE_URL}/sell-your-home-to-buy-at-sierra-skyeview`
+                }
+              ]
+            })
+          }}
         />
       </Head>
 

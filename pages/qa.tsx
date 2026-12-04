@@ -6,16 +6,6 @@ import Image from "next/image";
 
 import { HomesForSaleNearYou } from "../components/standard";
 const QA: NextPage = () => {
-  const [openItems, setOpenItems] = useState<number[]>([]);
-
-  const toggleItem = (index: number) => {
-    setOpenItems(prev => 
-      prev.includes(index) 
-        ? prev.filter(i => i !== index)
-        : [...prev, index]
-    );
-  };
-
   const faqs = [
     {
       question: "How much are the HOA fees at Sierra at Skyeview Homes?",
@@ -51,7 +41,7 @@ const QA: NextPage = () => {
     },
     {
       question: "What makes Sierra at Skyeview Homes different from other Las Vegas communities?",
-      answer: "The Sierra at Skyeview Area offers thoughtfully designed two-story homes with shared private driveways that bring ease and connection to Sky Canyon living. Located at 3,000+ foot elevation in Skye Canyon, this community provides stunning mountain views, cooler temperatures, and access to Mount Charleston just 30 minutes away. The homes feature open-concept layouts, premium finishes, and smart home technology included."
+      answer: "The Sierra at Skyeview Area offers thoughtfully designed two-story homes with shared private driveways that bring ease and connection to Skye Canyon living. Located at 3,000+ foot elevation in Skye Canyon, this community provides stunning mountain views, cooler temperatures, and access to Mount Charleston just 30 minutes away. The homes feature open-concept layouts, premium finishes, and smart home technology included."
     },
     {
       question: "How close is Sierra at Skyeview Homes to the Las Vegas Strip?",
@@ -99,6 +89,16 @@ const QA: NextPage = () => {
     }
   ];
 
+  const [openItems, setOpenItems] = useState<number[]>(() => faqs.map((_, i) => i));
+
+  const toggleItem = (index: number) => {
+    setOpenItems(prev =>
+      prev.includes(index)
+        ? prev.filter(i => i !== index)
+        : [...prev, index]
+    );
+  };
+
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -128,6 +128,29 @@ const QA: NextPage = () => {
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta name="keywords" content="Sierra at Skyeview FAQ, Sierra at Skyeview Homes questions, realtor service when buying a new home, buyer's agent Sierra at Skyeview, HOA fees, Mount Charleston area homes, zip code 89166, Northwest Las Vegas new homes FAQ, Dr. Jan Duffy" />
         <link rel="canonical" href="https://www.sierraskyeview.com/qa" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.sierraskyeview.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Q&A",
+                  "item": "https://www.sierraskyeview.com/qa"
+                }
+              ]
+            })
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

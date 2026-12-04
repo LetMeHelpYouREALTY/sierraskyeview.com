@@ -3,9 +3,19 @@ import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { PAGE_AGENT_REFERENCE } from "../lib/schemaIds";
 
-import { HomesForSaleNearYou } from "../components/standard";
+import { HomesForSaleNearYou, QABlock } from "../components/standard";
+
+const NEW_BUILD_QA = [
+  {
+    q: "What are the benefits of buying new construction at Sierra at Skyeview?",
+    a: "New construction homes at Sierra at Skyeview in Skye Canyon offer modern two-story layouts, energy-efficient systems, builder warranty coverage, design selections when building from dirt, and access to Skye Canyon master-plan amenities at 3,000+ foot elevation.",
+  },
+  {
+    q: "How does Dr. Jan Duffy help buyers with new construction homes?",
+    a: "Dr. Jan Duffy represents the buyer—not the builder—providing lot selection guidance, comparable Skye Canyon resale analysis, SID 609/610 assessment verification, contract review, and walkthrough oversight through closing.",
+  },
+];
 const NewBuildHomes: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -81,38 +91,6 @@ const NewBuildHomes: NextPage = () => {
                   "position": 2,
                   "name": "New Construction Homes",
                   "item": "https://www.sierraskyeview.com/new-build-homes"
-                }
-              ]
-            })
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PAGE_AGENT_REFERENCE) }}
-        />
-        {/* FAQ Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": "What are the benefits of buying new construction homes at Sierra at Skyeview?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Buying new construction homes at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas, offers modern home designs, energy-efficient systems, warranty coverage, customization opportunities, and access to master-planned community amenities. The elevated location at 3,000+ feet provides cooler temperatures, mountain views, and proximity to Mount Charleston."
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": "How does Dr. Jan Duffy help buyers with new construction homes?",
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Dr. Jan Duffy provides expert realtor service when buying a new home, including lot selection guidance, market analysis, negotiation expertise, construction oversight, and independent buyer representation. Her realtor service when buying a new home ensures buyers get the best value, terms, and lot selection for their new construction purchase."
-                  }
                 }
               ]
             })
@@ -506,14 +484,16 @@ const NewBuildHomes: NextPage = () => {
           </div>
         </section>
 
+        <QABlock items={NEW_BUILD_QA} campaign="new-build-homes" heading="Questions buyers ask about new construction" />
+
         {/* Call to Action */}
         <section className="py-16 bg-blue-600 text-white">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Start Building Your Dream Home Today!
+              Plan Your Sierra at Skyeview Build With Independent Representation
             </h2>
             <p className="text-lg mb-8">
-              Don't wait! New build homes in the Sierra at Skyeview Area are in high demand. Contact Dr. Jan Duffy today to get VIP access and start your new home construction.
+              Contact Dr. Jan Duffy before your first builder visit to review current lot releases, pricing, and buyer representation options at Sierra at Skyeview.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:7029034687" className="bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-colors">
