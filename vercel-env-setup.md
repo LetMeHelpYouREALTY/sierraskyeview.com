@@ -8,14 +8,17 @@ Add these exact variables in your Vercel project settings:
 - Navigate to your project: `sierraskyeview.com`
 - Go to **Settings** → **Environment Variables**
 
-### 2. Add These Variables:
+### 2. Add These Variables (store secrets in 1Password Environments, never in git):
 
 ```
-NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=ddjixgcbk
-CLOUDINARY_API_KEY=315694383945135
-CLOUDINARY_API_SECRET=BBWXrhzVJLAciCzukIoLHMp602c
+NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=<your-cloud-name>
+CLOUDINARY_API_KEY=<from-1password-environment>
+CLOUDINARY_API_SECRET=<from-1password-environment>
 CLOUDINARY_FOLDER=sierraskyeview
+FOLLOW_UP_BOSS_API_KEY=<from-1password-environment>
 ```
+
+> **Local development with 1Password Developer Tools:** Store these keys in a 1Password Developer Environment (marking `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`, `FOLLOW_UP_BOSS_API_KEY`, and `CLOUDFLARE_API_TOKEN` as `concealed: true`) and mount it as a local FIFO at `.env.local`. See `.1password/environments.toml` and `.env.local.example`.
 
 ### 3. Environment Selection:
 - ✅ **Production**
@@ -27,11 +30,11 @@ CLOUDINARY_FOLDER=sierraskyeview
 - Go to **Deployments** tab
 - Click **Redeploy** on the latest deployment
 
-## Cloudinary Setup Complete:
-- ✅ Cloud Name: `ddjixgcbk`
-- ✅ API Key: `315694383945135`
-- ✅ API Secret: `BBWXrhzVJLAciCzukIoLHMp602c`
-- ✅ Folder: `sierraskyeview` (created)
+## Cloudinary Setup Checklist:
+- ✅ Cloud Name configured in Vercel & 1Password (`NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME`)
+- ✅ API Key & API Secret stored concealed in Vercel & 1Password (`CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`)
+- ✅ Folder configured (`CLOUDINARY_FOLDER=sierraskyeview`)
+- ✅ Follow Up Boss key stored concealed for `/api/contact` (`FOLLOW_UP_BOSS_API_KEY`)
 - ✅ Next.js build: ✅ Working
 - ✅ Static generation: ✅ Working
 

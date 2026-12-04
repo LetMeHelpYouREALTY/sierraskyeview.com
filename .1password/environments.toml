@@ -1,0 +1,12 @@
+# 1Password Developer Tools plugin configuration for sierraskyeview.com
+#
+# Default mode (active below): the beforeShellExecution hook automatically
+# discovers and validates any 1Password-mounted local .env file configured for
+# this workspace in the 1Password desktop app (and fails open on CI/Cloud VMs).
+#
+# Strict configured mode: once your 1Password Environment is mounted at
+# .env.local on macOS/Linux, uncomment the line below to require that .env.local
+# exists as an enabled 1Password FIFO (blocking shell commands if replaced with
+# a plain-text file or disabled):
+#
+# mount_paths = [".env.local"]
