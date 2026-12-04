@@ -185,6 +185,8 @@ class MyDocument extends Document {
           <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
           <link rel="icon" type="image/png" sizes="144x144" href="/favicon-144x144.png" />
           <link rel="apple-touch-icon" sizes="180x180" href="/headshot-180.png" />
+          <link rel="dns-prefetch" href="https://em.realscout.com" />
+          <link rel="dns-prefetch" href="https://www.realscout.com" />
           <link rel="sitemap" type="application/xml" href="https://www.sierraskyeview.com/sitemap.xml" />
           
           {/* Google Search Console Verification */}
@@ -267,7 +269,7 @@ class MyDocument extends Document {
             dangerouslySetInnerHTML={{ __html: JSON.stringify(PLACE_SCHEMA) }}
           />
         </Head>
-        <body className="bg-black antialiased">
+        <body className="bg-white text-stone-800 antialiased">
           <Main />
           <NextScript />
         </body>

@@ -1,4 +1,4 @@
-import Script from "next/script";
+import { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -37,16 +37,66 @@ export function BookButton({
   );
 }
 
+const REALSCOUT_SCRIPT_ID = "realscout-web-components";
+const REALSCOUT_SCRIPT_SRC = "https://em.realscout.com/widgets/realscout-web-components.umd.js";
+
+function loadRealScoutOnce() {
+  if (typeof document === "undefined" || document.getElementById(REALSCOUT_SCRIPT_ID)) return;
+  const script = document.createElement("script");
+  script.id = REALSCOUT_SCRIPT_ID;
+  script.type = "module";
+  script.async = true;
+  script.src = REALSCOUT_SCRIPT_SRC;
+  document.head.appendChild(script);
+}
+
 /** Live listings, placed right below each page's hero. */
 export function HomesForSaleNearYou({ campaign }: { campaign: string }) {
+  const widgetRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (document.getElementById(REALSCOUT_SCRIPT_ID)) return;
+
+    const trigger = () => {
+      loadRealScoutOnce();
+      cleanup();
+    };
+
+    const onScroll = () => {
+      if (window.scrollY > 10) trigger();
+    };
+
+    let observer: IntersectionObserver | null = null;
+    const node = widgetRef.current;
+    if (node && typeof IntersectionObserver !== "undefined") {
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) trigger();
+        },
+        { rootMargin: "0px" }
+      );
+      observer.observe(node);
+    }
+
+    const events: (keyof WindowEventMap)[] = ["pointerdown", "touchstart", "keydown"];
+    events.forEach((ev) => window.addEventListener(ev, trigger, { once: true, passive: true }));
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    function cleanup() {
+      if (observer) {
+        observer.disconnect();
+        observer = null;
+      }
+      events.forEach((ev) => window.removeEventListener(ev, trigger));
+      window.removeEventListener("scroll", onScroll);
+    }
+
+    return cleanup;
+  }, []);
+
   return (
     <section className="lux-section bg-white" aria-labelledby={`listings-${campaign}`}>
-      <Script
-        id="realscout-web-components"
-        src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
-        type="module"
-        strategy="afterInteractive"
-      />
       <div className="max-w-6xl mx-auto px-4">
         <h2 id={`listings-${campaign}`} className="lux-h2 text-center">
           Homes for sale near you
@@ -56,6 +106,7 @@ export function HomesForSaleNearYou({ campaign }: { campaign: string }) {
           Skye Canyon and ZIP 89166, open the full search.
         </p>
         <div
+          ref={widgetRef}
           className="min-h-[280px]"
           dangerouslySetInnerHTML={{
             __html:
@@ -192,7 +243,7 @@ export function MeetDrJan({ campaign }: { campaign: string }) {
             the home with you before closing. Call {PHONE_DISPLAY} or book a time below.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <BookButton campaign={campaign} medium="meet">Book a buyer consultation</BookButton>
+            <BookButton campaign={campaign} medium="meet">Schedule a Skye Canyon consultation</BookButton>
             <a href={`tel:${PHONE_TEL}`} className="lux-btn-outline">Call {PHONE_DISPLAY}</a>
           </div>
         </div>

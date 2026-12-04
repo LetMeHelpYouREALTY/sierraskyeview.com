@@ -6,50 +6,44 @@ const SITE = "https://www.sierraskyeview.com";
 const LlmsTxt = () => null;
 
 const buildLlmsTxt = () => `
-# Sierra at Skyeview Homes — buyer resource site
-# Curated by Dr. Jan Duffy, buyer's agent for Sierra at Skyeview and Skye Canyon. She represents buyers, not the builder.
+# Sierra at Skyeview Homes
 
-> Sierra at Skyeview is a Century Communities neighborhood of two-story homes in Skye Canyon, Las Vegas, NV 89166.
-> Builder page: ${SIERRA_PRICING_SOURCE}
+> Buyer resource site for Sierra at Skyeview, a Century Communities neighborhood of two-story new construction homes in Skye Canyon, Las Vegas, NV 89166. Curated by independent buyer's agent Dr. Jan Duffy (702-903-4687, 8925 Vanhoy Creek St., Las Vegas, NV 89166), who represents buyers rather than the builder.
 
-## Contact (NAP)
-- Name: Dr. Jan Duffy
-- Phone: (702) 903-4687
-- Email: DrDuffy@SierraSkyeview.com
-- Community sales address: 8925 Vanhoy Creek St., Las Vegas, NV 89166 (Sierra at Skyeview at Skye Canyon)
+## Primary Pages
 
-## Primary pages
-- ${SITE}/ : New construction buyer representation at Sierra at Skyeview
-- ${SITE}/floor-plans : Floor plans and availability overview
-- ${SITE}/model-1602 : Residence 1602 (1,602 sq ft, 3 bed, 2.5 bath)
-- ${SITE}/model-1708 : Residence 1708 (1,708 sq ft, 3-4 bed, 2.5 bath)
-- ${SITE}/model-1965 : Residence 1965 (1,965 sq ft, 3-5 bed, 2.5-3 bath)
-- ${SITE}/quick-move-in : Quick move-in inventory
-- ${SITE}/new-build-homes : New construction buying guide
-- ${SITE}/community : Skye Canyon community guide
-- ${SITE}/northwest-las-vegas-new-homes : Northwest Las Vegas new homes guide
-- ${SITE}/homes-near-mount-charleston : Homes near Mount Charleston guide
-- ${SITE}/mortgage-calculator : Skye Canyon monthly payment calculator
-- ${SITE}/qa : Buyer FAQs (pricing, HOA, SID 609/610, buyer agent role)
-- ${SITE}/services : Independent buyer representation services
-- ${SITE}/sell-your-home-to-buy-at-sierra-skyeview : Sell current home to buy at Sierra at Skyeview
-- ${SITE}/reviews : Client reviews on Realtor.com and Zillow
-- ${SITE}/blog : Buyer blog and guides
-- ${SITE}/about : About Dr. Jan Duffy, buyer's agent
-- ${SITE}/contact : Contact Dr. Jan Duffy and schedule a tour
+- [Sierra at Skyeview Homes](${SITE}/): Overview of builder starting prices, recent Skye Canyon sales, drive times, amenities, and buyer representation.
+- [Floor Plans Comparison](${SITE}/floor-plans): Side-by-side comparison of Residence 1602, Residence 1708, and Residence 1965.
+- [Residence 1602](${SITE}/model-1602): 1,602 sq ft, 3 bedrooms, 2.5 baths.
+- [Residence 1708](${SITE}/model-1708): 1,708 sq ft, 3 to 4 bedrooms, 2.5 baths.
+- [Residence 1965](${SITE}/model-1965): 1,965 sq ft, 3 to 5 bedrooms, 2.5 to 3 baths.
+- [Quick Move-In Homes](${SITE}/quick-move-in): Spec and quick move-in inventory at Sierra at Skyeview.
+- [New Construction Guide](${SITE}/new-build-homes): Step-by-step guide to buying new construction in Skye Canyon.
+- [Skye Canyon Community Guide](${SITE}/community): Parks, Skye Center, Skye Fitness, schools, HOA, and SID 609/610 details.
+- [Northwest Las Vegas New Homes](${SITE}/northwest-las-vegas-new-homes): New-construction overview across ZIP 89166 and Northwest Las Vegas.
+- [Homes Near Mount Charleston](${SITE}/homes-near-mount-charleston): Living at Skye Canyon near State Route 157 and Kyle Canyon.
+- [Mortgage Calculator](${SITE}/mortgage-calculator): Estimate monthly payments including HOA dues and SID 609/610 considerations.
+- [Buyer Q&A](${SITE}/qa): 20 buyer questions on pricing, HOA, SID 609/610, warranties, and buyer agent registration.
+- [Buyer Representation Services](${SITE}/services): Price checks, lot review, incentive math, and construction walk-throughs.
+- [Sell Your Home to Buy at Sierra at Skyeview](${SITE}/sell-your-home-to-buy-at-sierra-skyeview): Coordinating a home sale with a new-construction closing timeline.
+- [Client Reviews](${SITE}/reviews): Direct links to Dr. Jan Duffy's public profiles on Realtor.com and Zillow.
+- [Buyer Blog](${SITE}/blog): Articles on Skye Canyon, HOA fees, new construction vs. resale, and buyer representation.
+- [About Dr. Jan Duffy](${SITE}/about): Background, office location, and buyer-side representation focus.
+- [Contact Dr. Jan Duffy](${SITE}/contact): Phone (702) 903-4687, email DrDuffy@SierraSkyeview.com, and tour scheduling.
 
-## Skye Canyon facts (retrieved 2026-11-20; sources on the home page)
-- Skye Canyon: 1,000-acre master plan at U.S. 95 and Skye Canyon Park Drive, ZIP 89166, planned for 6,500 homes (skyecanyon.com/facts).
-- Recent sales: 309 Skye Canyon closings at a $535,000 median, 12 months ending 2026-09-18 (Nevada Real Estate Group, MLS records).
-- Amenities: 15-acre Skye Canyon Park, 8,142 sq ft Skye Center, 9,663 sq ft Skye Fitness, seven parks (skyecanyon.com).
-- Some parcels sit in City of Las Vegas SIDs 609 and 610, final payments 2047 and 2048 (Nevada Real Estate Group).
-- Zoned schools (names only, confirm by address with CCSD): Kenneth Divich Elementary, Edmundo Escobedo Sr. Middle, Arbor View High.
+## Skye Canyon Facts
 
-## Pricing note
-Prices change often, so this file lists none. Site pages show Century Communities pricing as of ${SIERRA_PRICING_AS_OF}, subject to change; confirm current pricing on the builder page above before writing an offer.
+- Master plan: 1,000 acres at U.S. 95 and Skye Canyon Park Drive, ZIP 89166, planned for 6,500 homes (retrieved 2026-11-20 from [Skye Canyon Facts](https://www.skyecanyon.com/facts/)).
+- Recent sales: 309 Skye Canyon closings at a $535,000 median in the 12 months ending 2026-09-18 (Nevada Real Estate Group MLS records).
+- Amenities: 15-acre Skye Canyon Park, 8,142 sq ft Skye Center, 9,663 sq ft Skye Fitness, and seven community parks.
+- Special assessments: Some parcels sit in City of Las Vegas SIDs 609 and 610 (final payments in 2047 and 2048).
+- Zoned schools (confirm by address with CCSD): Kenneth Divich Elementary, Edmundo Escobedo Sr. Middle, and Arbor View High School.
 
-## Crawling
-See ${SITE}/robots.txt for AI crawler allowlist.
+## Pricing & Crawling
+
+- [Century Communities Sierra at Skyeview](${SIERRA_PRICING_SOURCE}): Official builder pricing reference (site pages reflect ${SIERRA_PRICING_AS_OF}; verify current lot pricing before writing an offer).
+- [Robots & AI Crawler Policy](${SITE}/robots.txt): Crawler allowlist and sitemap reference.
+- [XML Sitemap](${SITE}/sitemap.xml): Full index of canonical URLs.
 `.trim();
 
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {

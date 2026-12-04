@@ -74,7 +74,6 @@ const Home: NextPage = () => {
         />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/" />
-        <link rel="preload" as="image" href="/9026-rimerton-street-exterior.jpg" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       </Head>
 
@@ -88,8 +87,9 @@ const Home: NextPage = () => {
             alt="Two-story home on a Skye Canyon street in northwest Las Vegas"
             fill
             priority
+            fetchPriority="high"
             sizes="100vw"
-            quality={70}
+            quality={65}
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
@@ -246,7 +246,7 @@ const Home: NextPage = () => {
               <li><strong className="text-stone-900">Incentives.</strong> Which builder incentive fits your loan, and what it costs you in price.</li>
               <li><strong className="text-stone-900">Walk-throughs.</strong> Construction and final walk-throughs with you, and the punch list.</li>
               <li className="pt-2 flex flex-wrap gap-4 items-center">
-                <BookButton campaign={CAMPAIGN} medium="services">Book a buyer consultation</BookButton>
+                <BookButton campaign={CAMPAIGN} medium="services">Schedule a buyer strategy call</BookButton>
                 <Link href="/services" className="lux-btn-outline">Full buyer services</Link>
               </li>
               <li className="text-sm text-stone-600">
