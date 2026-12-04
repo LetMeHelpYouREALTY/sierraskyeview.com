@@ -60,6 +60,21 @@ const Reviews: NextPage = () => (
         name="description"
         content="Read client reviews of Dr. Jan Duffy on Realtor.com and Zillow, then book a buyer consultation for Sierra at Skyeview in Skye Canyon, Las Vegas 89166."
       />
+      <meta property="og:title" content="Reviews of Dr. Jan Duffy | Sierra at Skyeview Buyer's Agent" />
+      <meta
+        property="og:description"
+        content="Read client reviews of Dr. Jan Duffy on Realtor.com and Zillow for Sierra at Skyeview in Skye Canyon, Las Vegas 89166."
+      />
+      <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://www.sierraskyeview.com/reviews" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content="Reviews of Dr. Jan Duffy | Sierra at Skyeview Buyer's Agent" />
+      <meta
+        name="twitter:description"
+        content="Read client reviews of Dr. Jan Duffy on Realtor.com and Zillow for Sierra at Skyeview in Skye Canyon."
+      />
+      <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
       <link rel="canonical" href="https://www.sierraskyeview.com/reviews" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
     </Head>

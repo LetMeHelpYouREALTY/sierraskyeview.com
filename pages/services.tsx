@@ -103,13 +103,15 @@ const Services: NextPage = () => {
         <meta name="keywords" content="realtor service when buying a new home, buyer's agent Sierra at Skyeview, new construction realtor, buyer representation Northwest Las Vegas, Skye Canyon realtor, 89166 real estate agent, Mount Charleston area realtor, new home construction guidance" />
         <meta property="og:title" content="New Construction Buyer's Agent Services | Sierra at Skyeview" />
         <meta property="og:description" content="Realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas from buyer's agent Dr. Jan Duffy. Located in Skye Canyon near Mount Charleston. Expert new home construction guidance and buyer representation." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/design%2004_new%202.jpg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image:width" content="1086" />
+        <meta property="og:image:height" content="724" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.sierraskyeview.com/services" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Services - Sierra at Skyeview Homes" />
         <meta name="twitter:description" content="Explore Dr. Jan Duffy's new construction services and buyer representation." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/design%2004_new%202.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/services" />
         <script
           type="application/ld+json"

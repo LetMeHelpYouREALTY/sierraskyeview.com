@@ -86,6 +86,10 @@ const HomesNearMountCharleston: NextPage = () => {
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/homes-near-mount-charleston" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Homes Near Mount Charleston | Sierra at Skyeview" />
+        <meta name="twitter:description" content="New construction homes near Mount Charleston at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas 89166." />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/homes-near-mount-charleston" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />

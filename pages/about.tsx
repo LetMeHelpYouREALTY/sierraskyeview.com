@@ -27,13 +27,15 @@ const About: NextPage = () => {
         <meta name="keywords" content="Dr. Jan Duffy, realtor service when buying a new home, buyer's agent Sierra at Skyeview, new construction specialist, Skye Canyon realtor, Northwest Las Vegas real estate agent, 89166 realtor, Mount Charleston area buyer's agent" />
         <meta property="og:title" content="About Dr. Jan Duffy | Sierra at Skyeview Buyer's Agent" />
         <meta property="og:description" content="Meet Dr. Jan Duffy, your trusted realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. Buyer's agent specializing in new home construction and independent advocacy." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/design%2004_new%202.jpg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image:width" content="1086" />
+        <meta property="og:image:height" content="724" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.sierraskyeview.com/about" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="About Dr. Jan Duffy - Sierra at Skyeview Homes" />
         <meta name="twitter:description" content="Meet Dr. Jan Duffy, Buyer's Agent for Sierra at Skyeview Homes in Skye Canyon." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/design%2004_new%202.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/about" />
         <script
           type="application/ld+json"

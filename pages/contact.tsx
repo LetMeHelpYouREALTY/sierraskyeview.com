@@ -66,13 +66,15 @@ const Contact: NextPage = () => {
         <meta name="keywords" content="contact Dr. Jan Duffy, realtor service when buying a new home, Sierra at Skyeview contact, buyer's agent contact, Skye Canyon realtor contact, Northwest Las Vegas real estate agent, 89166 realtor phone" />
         <meta property="og:title" content="Contact Realtor Service When Buying a New Home | Sierra at Skyeview" />
         <meta property="og:description" content="Contact realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. Buyer's agent Dr. Jan Duffy provides expert real estate guidance." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/design%2004_new%202.jpg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image:width" content="1086" />
+        <meta property="og:image:height" content="724" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.sierraskyeview.com/contact" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Contact Dr. Jan Duffy - Sierra at Skyeview Homes" />
         <meta name="twitter:description" content="Call or email Dr. Jan Duffy for Sierra at Skyeview Homes buyer representation." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/design%2004_new%202.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/contact" />
         
         {/* Contact Schema */}

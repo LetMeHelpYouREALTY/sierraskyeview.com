@@ -17,6 +17,21 @@ const SellToBuySierra: NextPage = () => {
           name="description"
           content="Coordinate your resale timeline with a new Century Communities home at Sierra at Skyeview in Skye Canyon (89166). Listing strategy from buyer's agent Dr. Jan Duffy."
         />
+        <meta property="og:title" content="Sell Your Home to Buy at Sierra at Skyeview | Dr. Jan Duffy" />
+        <meta
+          property="og:description"
+          content="Coordinate your resale timeline with a new Century Communities home at Sierra at Skyeview in Skye Canyon (89166). Listing strategy from buyer's agent Dr. Jan Duffy."
+        />
+        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={`${SITE_URL}/sell-your-home-to-buy-at-sierra-skyeview`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Sell Your Home to Buy at Sierra at Skyeview | Dr. Jan Duffy" />
+        <meta
+          name="twitter:description"
+          content="Coordinate your resale timeline with a new Century Communities home at Sierra at Skyeview in Skye Canyon (89166)."
+        />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link
           rel="canonical"
           href={`${SITE_URL}/sell-your-home-to-buy-at-sierra-skyeview`}

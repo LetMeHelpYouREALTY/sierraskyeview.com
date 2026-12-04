@@ -35,11 +35,13 @@ const Model1965: NextPage = () => {
           property="og:description"
           content="1,965 sq ft homes for sale at Sierra at Skyeview in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. View real-time availability, pricing, and incentives. 3 bed, 2.5 bath new construction. Expert realtor service when buying a new home."
         />
+        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/model-1965" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="1,965 sq ft Homes for Sale at Sierra at Skyeview" />
         <meta name="twitter:description" content="View 1,965 sq ft new construction homes in Skye Canyon, Northwest Las Vegas. Expert buyer representation available." />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/model-1965" />
         {/* Breadcrumb Schema */}
         <script

@@ -67,6 +67,12 @@ const Home: NextPage = () => {
         <meta property="og:url" content="https://www.sierraskyeview.com/" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Sierra at Skyeview Homes | Skye Canyon, NV" />
+        <meta
+          name="twitter:description"
+          content="Sierra at Skyeview new homes in Skye Canyon, Las Vegas 89166: builder prices, recent sales, commute and schools, with buyer's agent Dr. Jan Duffy."
+        />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/" />
         <link rel="preload" as="image" href="/9026-rimerton-street-exterior.jpg" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />

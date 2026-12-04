@@ -86,6 +86,10 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/northwest-las-vegas-new-homes" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Northwest Las Vegas New Homes | Sierra at Skyeview" />
+        <meta name="twitter:description" content="Sierra at Skyeview new construction homes in Skye Canyon, Northwest Las Vegas 89166 with buyer's agent Dr. Jan Duffy." />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/northwest-las-vegas-new-homes" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />

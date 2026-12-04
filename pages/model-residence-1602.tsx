@@ -15,6 +15,7 @@ const ModelResidence1602Redirect = () => {
       <Head>
         <title>Redirecting to 1,602 sq ft Homes - Sierra at Skyeview</title>
         <meta name="description" content="Redirecting to 1,602 sq ft homes page at Sierra at Skyeview." />
+        <meta name="robots" content="noindex, follow" />
         <meta httpEquiv="refresh" content="0; url=/model-1602" />
         <link rel="canonical" href="https://www.sierraskyeview.com/model-1602" />
       </Head>
