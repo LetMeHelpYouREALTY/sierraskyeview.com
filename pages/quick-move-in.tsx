@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 
 import { HomesForSaleNearYou, QABlock } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 
 const QUICK_MOVE_IN_QA = [
   {
@@ -36,13 +37,13 @@ const QuickMoveIn: NextPage = () => {
         <meta name="description" content="Sierra at Skyeview quick move-in homes in Skye Canyon, Northwest Las Vegas 89166. Compare Century Communities homes and delivery dates with Dr. Jan Duffy." />
         <meta property="og:title" content="Sierra at Skyeview Quick Move-In Homes | Available Now" />
         <meta property="og:description" content="Sierra at Skyeview quick move-in homes available now in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. New construction homes ready for immediate occupancy. Expert realtor service when buying a new home." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/quick-move-in" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Sierra at Skyeview Quick Move-In Homes | Available Now" />
         <meta name="twitter:description" content="Sierra at Skyeview quick move-in homes available now in Northwest Las Vegas. New construction homes ready for immediate occupancy." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <meta name="keywords" content="Sierra at Skyeview quick move-in homes, Sierra at Skyeview Homes available now, homes for sale Northwest Las Vegas ready, realtor service when buying a new home, Sierra at Skyeview 89166, Mount Charleston area homes, Northwest Las Vegas new construction" />
         <link rel="canonical" href="https://www.sierraskyeview.com/quick-move-in" />
         {/* Breadcrumb Schema */}
@@ -154,9 +155,8 @@ const QuickMoveIn: NextPage = () => {
         </section>
 
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-green-600 to-green-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+        <CommunityHero image="clusterDrive" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-6">
               Sierra at Skyeview Quick Move-In Homes Available Now
             </h1>
             <div className="flex flex-col items-center gap-4 mb-8">
@@ -172,8 +172,7 @@ const QuickMoveIn: NextPage = () => {
                 Schedule Tour Today
               </Link>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="quick-move-in" />
 
 

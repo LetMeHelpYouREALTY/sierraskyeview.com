@@ -12,13 +12,13 @@ const BlogPost: NextPage = () => {
         <meta name="description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, what to expect, and how to budget for HOA costs." />
         <meta property="og:title" content="HOA Fees Guide | Sierra at Skyeview" />
         <meta property="og:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-community-park.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="HOA Fees Guide | Sierra at Skyeview" />
         <meta name="twitter:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-community-park.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" />
         
         {/* Article Schema */}
@@ -34,7 +34,7 @@ const BlogPost: NextPage = () => {
               },
               "headline": "Understanding HOA Fees: What to Know Before Buying",
               "description": "A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect.",
-              "image": "https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg",
+              "image": "https://www.sierraskyeview.com/heroes/hero-community-park.jpg",
               "author": {
                 "@type": "Person",
                 "name": "Dr. Jan Duffy",
@@ -113,8 +113,8 @@ const BlogPost: NextPage = () => {
 
           <div className="relative h-96 mb-8 rounded-lg overflow-hidden">
             <Image
-              src="/9026-rimerton-kitchen-real.jpg"
-              alt="Modern luxury kitchen at Sierra at Skyeview Homes"
+              src="/heroes/hero-community-park.jpg"
+              alt="Skye Canyon community park near Sierra at Skyeview"
               fill
               className="object-cover"
               priority

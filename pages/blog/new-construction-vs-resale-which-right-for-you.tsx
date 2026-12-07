@@ -12,13 +12,13 @@ const BlogPost: NextPage = () => {
         <meta name="description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget. Expert guidance from buyer's agent Dr. Jan Duffy." />
         <meta property="og:title" content="New Construction vs Resale | Buyer Guide" />
         <meta property="og:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="New Construction vs Resale | Buyer Guide" />
         <meta name="twitter:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" />
         
         {/* Article Schema */}
@@ -34,7 +34,7 @@ const BlogPost: NextPage = () => {
               },
               "headline": "New Construction vs. Resale: Which is Right for You?",
               "description": "Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget.",
-              "image": "https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg",
+              "image": "https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg",
               "author": {
                 "@type": "Person",
                 "name": "Dr. Jan Duffy",
@@ -113,8 +113,8 @@ const BlogPost: NextPage = () => {
 
           <div className="relative h-96 mb-8 rounded-lg overflow-hidden">
             <Image
-              src="/9026-rimerton-living-room-real.jpg"
-              alt="Spacious luxury living room at Sierra at Skyeview Homes"
+              src="/heroes/hero-golden-hour-street.jpg"
+              alt="Golden-hour street view of Sierra at Skyeview homes in Skye Canyon"
               fill
               className="object-cover"
               priority

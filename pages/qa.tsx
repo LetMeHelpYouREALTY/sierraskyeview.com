@@ -5,6 +5,7 @@ import { useState } from "react";
 import Image from "next/image";
 
 import { HomesForSaleNearYou } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 const QA: NextPage = () => {
   const faqs = [
     {
@@ -119,13 +120,13 @@ const QA: NextPage = () => {
         <meta name="description" content="Answers on pricing, HOA, amenities, and buying at Sierra at Skyeview in Skye Canyon, Las Vegas 89166." />
         <meta property="og:title" content="Sierra at Skyeview FAQs | Dr. Jan Duffy" />
         <meta property="og:description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-community-park.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/qa" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Sierra at Skyeview FAQs | Dr. Jan Duffy" />
         <meta name="twitter:description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-community-park.jpg" />
         <meta name="keywords" content="Sierra at Skyeview FAQ, Sierra at Skyeview Homes questions, realtor service when buying a new home, buyer's agent Sierra at Skyeview, HOA fees, Mount Charleston area homes, zip code 89166, Northwest Las Vegas new homes FAQ, Dr. Jan Duffy" />
         <link rel="canonical" href="https://www.sierraskyeview.com/qa" />
         <script
@@ -193,9 +194,8 @@ const QA: NextPage = () => {
 
       <main className="pt-16">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+        <CommunityHero image="communityPark" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-6">
               Sierra at Skyeview FAQs for Northwest Las Vegas Buyers
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
@@ -209,8 +209,7 @@ const QA: NextPage = () => {
                 📧 Email Questions
               </a>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="qa" />
 
 

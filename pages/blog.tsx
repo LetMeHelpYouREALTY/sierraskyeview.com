@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 import { HomesForSaleNearYou } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 const Blog: NextPage = () => {
   const blogPosts = [
     {
@@ -66,13 +67,13 @@ const Blog: NextPage = () => {
         <meta name="keywords" content="Las Vegas real estate blog, new construction buyer guide, Skye Canyon neighborhood guide, home buying resources, realtor service when buying a new home, buyer's agent Las Vegas" />
         <meta property="og:title" content="Buyer Blog | Sierra at Skyeview Homes" />
         <meta property="og:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes. Learn about new construction, Skye Canyon, and the home buying process." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-desert-trail.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Buyer Blog | Sierra at Skyeview Homes" />
         <meta name="twitter:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes in Northwest Las Vegas." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-desert-trail.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog" />
         
         {/* Blog Schema */}
@@ -153,16 +154,14 @@ const Blog: NextPage = () => {
 
       <main className="pt-16">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
+        <CommunityHero image="desertTrail" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-4">
               Real Estate Blog & Buyer Resources
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl">
               Expert guides, tips, and resources to help you navigate the home buying process at Sierra at Skyeview Homes in Skye Canyon, Northwest Las Vegas.
             </p>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="blog" />
 
 

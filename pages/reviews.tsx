@@ -8,6 +8,7 @@ import {
   type QA,
 } from "../components/standard";
 import { SiteFooter, SiteHeader } from "../components/standard/SiteChrome";
+import { CommunityHero } from "../components/CommunityHero";
 
 const CAMPAIGN = "reviews";
 
@@ -65,7 +66,7 @@ const Reviews: NextPage = () => (
         property="og:description"
         content="Read client reviews of Dr. Jan Duffy on Realtor.com and Zillow for Sierra at Skyeview in Skye Canyon, Las Vegas 89166."
       />
-      <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+      <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-community-pool.jpg" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.sierraskyeview.com/reviews" />
       <meta name="twitter:card" content="summary_large_image" />
@@ -74,7 +75,7 @@ const Reviews: NextPage = () => (
         name="twitter:description"
         content="Read client reviews of Dr. Jan Duffy on Realtor.com and Zillow for Sierra at Skyeview in Skye Canyon."
       />
-      <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+      <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-community-pool.jpg" />
       <link rel="canonical" href="https://www.sierraskyeview.com/reviews" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
     </Head>
@@ -82,17 +83,15 @@ const Reviews: NextPage = () => (
     <SiteHeader campaign={CAMPAIGN} />
 
     <main className="pt-16 bg-white text-stone-800">
-      <section className="lux-section bg-stone-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <p className="lux-eyebrow">Reviews</p>
-          <h1 className="lux-h1 text-stone-900">Reviews of Dr. Jan Duffy, buyer&apos;s agent for Sierra at Skyeview</h1>
-          <p className="lux-lead mb-8">
+      <CommunityHero image="communityPool" size="standard" align="center">
+          <p className="text-xs uppercase tracking-[0.25em] mb-4 text-stone-200">Reviews</p>
+          <h1 className="lux-h1 text-white">Reviews of Dr. Jan Duffy, buyer&apos;s agent for Sierra at Skyeview</h1>
+          <p className="text-lg md:text-xl max-w-3xl mx-auto text-stone-100 mb-8">
             Read what clients wrote about Dr. Jan on the sites where they posted it. Then book a time to talk about
             buying at Sierra at Skyeview or anywhere in Skye Canyon.
           </p>
           <BookButton campaign={CAMPAIGN} medium="hero">Book a buyer consultation</BookButton>
-        </div>
-      </section>
+      </CommunityHero>
 
       <HomesForSaleNearYou campaign={CAMPAIGN} />
 

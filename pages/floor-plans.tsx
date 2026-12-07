@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 import { HomesForSaleNearYou } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 const FloorPlans: NextPage = () => {
   return (
     <>
@@ -12,13 +13,13 @@ const FloorPlans: NextPage = () => {
         <meta name="description" content="Compare Sierra at Skyeview floor plans and available homes in Skye Canyon, Las Vegas 89166, with Dr. Jan Duffy." />
         <meta property="og:title" content="Floor Plans | Sierra at Skyeview Homes 89166" />
         <meta property="og:description" content="Browse Sierra at Skyeview Homes floor plans and available homes. Located in Skye Canyon near Mount Charleston. View floor plans, quick move-in homes, pricing, and real-time availability. Expert realtor service when buying a new home." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/floor-plans" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Floor Plans | Sierra at Skyeview Homes 89166" />
         <meta name="twitter:description" content="Browse Sierra at Skyeview Homes floor plans and available homes in Skye Canyon, Northwest Las Vegas. View all floor plans, pricing, and real-time availability." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/floor-plans" />
         
         {/* Breadcrumb Schema */}
@@ -76,9 +77,8 @@ const FloorPlans: NextPage = () => {
 
       <main className="pt-16">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+        <CommunityHero image="clusterDrive" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-6">
               Sierra at Skyeview Floor Plans & Available Homes
             </h1>
             <div className="flex flex-col items-center gap-4 mb-8">
@@ -102,8 +102,7 @@ const FloorPlans: NextPage = () => {
                 🔍 Explore Available Homes & Quick Closings
               </a>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="floor-plans" />
 
 

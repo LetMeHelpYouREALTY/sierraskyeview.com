@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 
 import { HomesForSaleNearYou } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 const HomesNearMountCharleston: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -82,13 +83,13 @@ const HomesNearMountCharleston: NextPage = () => {
         <meta name="keywords" content="homes near Mount Charleston, Sierra at Skyeview Homes, Northwest Las Vegas homes, Skye Canyon 89166, 3,000 foot elevation homes, mountain view homes Las Vegas, realtor service when buying a new home, buyer's agent Mount Charleston area" />
         <meta property="og:title" content="Homes Near Mount Charleston | Sierra at Skyeview" />
         <meta property="og:description" content="Discover new construction homes near Mount Charleston at Sierra at Skyeview in Skye Canyon. Elevated living at 3,000+ feet with mountain views and cooler temperatures. Expert buyer representation from Dr. Jan Duffy." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/homes-near-mount-charleston" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Homes Near Mount Charleston | Sierra at Skyeview" />
         <meta name="twitter:description" content="New construction homes near Mount Charleston at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas 89166." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/homes-near-mount-charleston" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -123,17 +124,8 @@ const HomesNearMountCharleston: NextPage = () => {
 
       <main className="pt-16">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4">
-            <div className="text-center">
-              <Image
-                src="/9026-rimerton-street-exterior.jpg"
-                alt="Sierra at Skyeview home in Skye Canyon near Mount Charleston, Northwest Las Vegas 89166"
-                width={1200}
-                height={600}
-                className="w-full max-w-4xl mx-auto h-56 md:h-72 object-cover rounded-lg shadow-lg mb-8"
-                priority
-              />
+        <CommunityHero image="mountainVista" size="standard" align="center">
+<div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Homes Near Mount Charleston | Sierra at Skyeview Northwest Las Vegas
               </h1>
@@ -149,8 +141,7 @@ const HomesNearMountCharleston: NextPage = () => {
                 </a>
               </div>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="homes-near-mount-charleston" />
 
 

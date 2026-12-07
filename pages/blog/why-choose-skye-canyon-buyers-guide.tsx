@@ -12,13 +12,13 @@ const BlogPost: NextPage = () => {
         <meta name="description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, elevation benefits, and lifestyle advantages from buyer's agent Dr. Jan Duffy." />
         <meta property="og:title" content="Why Choose Skye Canyon | Buyer's Guide" />
         <meta property="og:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/why-choose-skye-canyon-buyers-guide" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Why Choose Skye Canyon | Buyer's Guide" />
         <meta name="twitter:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/why-choose-skye-canyon-buyers-guide" />
         
         {/* Article Schema */}
@@ -34,7 +34,7 @@ const BlogPost: NextPage = () => {
               },
               "headline": "Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas",
               "description": "Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, elevation benefits, and lifestyle advantages.",
-              "image": "https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg",
+              "image": "https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg",
               "author": {
                 "@type": "Person",
                 "name": "Dr. Jan Duffy",
@@ -113,8 +113,8 @@ const BlogPost: NextPage = () => {
 
           <div className="relative h-96 mb-8 rounded-lg overflow-hidden">
             <Image
-              src="/9026-rimerton-neighborhood-real.jpg"
-              alt="Beautiful Skye Canyon neighborhood with mountain views"
+              src="/heroes/hero-mountain-vista.jpg"
+              alt="Mountain vista over Skye Canyon and Sierra at Skyeview homes"
               fill
               className="object-cover"
               priority

@@ -63,7 +63,7 @@ const Home: NextPage = () => {
           property="og:description"
           content="Builder prices, recent Skye Canyon sales and buyer representation from Dr. Jan Duffy."
         />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <meta property="og:url" content="https://www.sierraskyeview.com/" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
@@ -72,7 +72,7 @@ const Home: NextPage = () => {
           name="twitter:description"
           content="Sierra at Skyeview new homes in Skye Canyon, Las Vegas 89166: builder prices, recent sales, commute and schools, with buyer's agent Dr. Jan Duffy."
         />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       </Head>
@@ -83,8 +83,8 @@ const Home: NextPage = () => {
         {/* Hero */}
         <section className="relative min-h-[78vh] flex items-end overflow-hidden">
           <Image
-            src="/9026-rimerton-street-exterior.jpg"
-            alt="Two-story home on a Skye Canyon street in northwest Las Vegas"
+            src="/heroes/hero-golden-hour-street.jpg"
+            alt="Sierra at Skyeview two-story home on a Skye Canyon street at golden hour with desert mountain views"
             fill
             priority
             fetchPriority="high"

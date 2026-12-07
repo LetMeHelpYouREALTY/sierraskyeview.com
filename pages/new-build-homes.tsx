@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 
 import { HomesForSaleNearYou, QABlock } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 
 const NEW_BUILD_QA = [
   {
@@ -63,13 +64,13 @@ const NewBuildHomes: NextPage = () => {
         <meta name="description" content="New build homes at Sierra at Skyeview in Skye Canyon, Las Vegas 89166. Compare plans with buyer's agent Dr. Jan Duffy." />
         <meta property="og:title" content="New Construction Homes | Sierra at Skyeview" />
         <meta property="og:description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. New build homes with custom options. Expert realtor service when buying a new home." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/new-build-homes" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="New Construction Homes | Sierra at Skyeview" />
         <meta name="twitter:description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. New build homes with custom options." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <meta name="keywords" content="Sierra at Skyeview new construction, Sierra at Skyeview new build homes, Sierra at Skyeview Homes new construction, realtor service when buying a new home, Sierra at Skyeview 89166, Northwest Las Vegas new construction, homes near Mount Charleston, zip code 89166" />
         <link rel="canonical" href="https://www.sierraskyeview.com/new-build-homes" />
         {/* Breadcrumb Schema */}
@@ -181,9 +182,8 @@ const NewBuildHomes: NextPage = () => {
         </section>
 
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+        <CommunityHero image="goldenHourStreet" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-6">
               Sierra at Skyeview New Build Homes Available Now
             </h1>
             <div className="flex flex-col items-center gap-4 mb-8">
@@ -207,8 +207,7 @@ const NewBuildHomes: NextPage = () => {
                 🔍 Explore Available Homes & Quick Closings
               </a>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="new-build-homes" />
 
 

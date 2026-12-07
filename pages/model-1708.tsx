@@ -6,6 +6,7 @@ import { useState, useEffect } from "react";
 import { CENTURY_COMMUNITIES_SELLER } from "../lib/schemaIds";
 
 import { HomesForSaleNearYou, QABlock } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 
 const MODEL_1708_QA = [
   {
@@ -49,13 +50,13 @@ const Model1708: NextPage = () => {
           property="og:description"
           content="1,708 sq ft homes for sale at Sierra at Skyeview in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. View real-time availability, pricing, and incentives. 3 bed, 2.5 bath new construction. Expert realtor service when buying a new home."
         />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/model-1708" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="1,708 sq ft Homes for Sale at Sierra at Skyeview" />
         <meta name="twitter:description" content="View 1,708 sq ft new construction homes in Skye Canyon, Northwest Las Vegas. Expert buyer representation available." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/model-1708" />
         {/* Breadcrumb Schema */}
         <script
@@ -143,14 +144,13 @@ const Model1708: NextPage = () => {
 
       <main className="pt-16">
         {/* Compact Hero Section */}
-        <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 text-white py-8">
-          <div className="max-w-7xl mx-auto px-4">
-            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <CommunityHero image="goldenHourStreet" size="compact" align="center">
+<div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
               <div className="flex-1">
                 <h1 className="text-3xl md:text-4xl font-bold mb-3">
                   1,708 sq ft Homes Available
                 </h1>
-                <p className="text-lg text-blue-100 mb-4">
+                <p className="text-lg text-stone-100 mb-4">
                   View real-time availability, pricing, and incentives for 1,708 sq ft homes at Sierra at Skyeview. Starting at $436,990 | 3 Bed | 2.5 Bath
                 </p>
                 <div className="flex flex-wrap gap-3">
@@ -165,7 +165,7 @@ const Model1708: NextPage = () => {
               <div className="md:w-80">
                 <div className="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/20">
                   <p className="text-sm font-semibold mb-2">Real-Time Information Available</p>
-                  <ul className="text-sm text-blue-100 space-y-1">
+                  <ul className="text-sm text-stone-100 space-y-1">
                     <li>✓ Premium view lots</li>
                     <li>✓ Incentive notes & status</li>
                     <li>✓ Real-time availability</li>
@@ -174,8 +174,7 @@ const Model1708: NextPage = () => {
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="model-1708" />
 
 
@@ -250,7 +249,7 @@ const Model1708: NextPage = () => {
                 <h2 className="text-2xl font-bold mb-1">
                   1,708 sq ft Homes for Sale
                 </h2>
-                <p className="text-blue-100 text-sm">
+                <p className="text-stone-100 text-sm">
                   Browse current listings with pricing, lot details, and incentives curated by <Link href="/about" className="underline hover:text-white">Dr. Jan Duffy</Link> • Includes information not found on public portals
                 </p>
               </div>
