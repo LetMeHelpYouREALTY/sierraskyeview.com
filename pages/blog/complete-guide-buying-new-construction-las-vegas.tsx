@@ -267,9 +267,9 @@ const BlogPost: NextPage = () => {
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
-              <div className="flex items-center justify-center gap-4">
-                            <p className="text-gray-400 mt-3">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
-            <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
+              <div className="flex flex-col items-center text-center gap-2 px-4">
+                <p className="text-gray-400">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+                <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
               </div>
               <div className="flex items-center justify-center gap-2">
                 <Image

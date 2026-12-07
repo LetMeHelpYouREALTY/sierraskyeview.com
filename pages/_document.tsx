@@ -6,8 +6,6 @@ import {
   BHHS_ORGANIZATION_ID,
   BUSINESS_ID,
   ORGANIZATION_ID,
-  PERSON_ID,
-  REAL_ESTATE_AGENT_ID,
   SITE_URL,
   WEBSITE_ID,
 } from "../lib/schemaIds";
@@ -75,8 +73,8 @@ const WEBSITE_SCHEMA = {
 
 const REAL_ESTATE_AGENT_SCHEMA = {
   "@context": "https://schema.org",
-  "@type": ["RealEstateAgent", "LocalBusiness"],
-  "@id": REAL_ESTATE_AGENT_ID,
+  "@type": ["RealEstateAgent", "LocalBusiness", "Person"],
+  "@id": AGENT_ID,
   "name": "Dr. Jan Duffy",
   "description":
     "Buyer's agent for Sierra at Skyeview new construction homes in Skye Canyon, Northwest Las Vegas.",
@@ -192,30 +190,6 @@ const REAL_ESTATE_AGENT_SCHEMA = {
       }
     ]
   }
-};
-
-/** Stable #agent / #person aliases pointing at the same agent entity. */
-const AGENT_ALIAS_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  "@id": AGENT_ID,
-  "name": "Dr. Jan Duffy",
-  "url": `${SITE_URL}/about`,
-  "mainEntityOfPage": { "@id": REAL_ESTATE_AGENT_ID }
-};
-
-const PERSON_ALIAS_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": PERSON_ID,
-  "name": "Dr. Jan Duffy",
-  "url": `${SITE_URL}/about`,
-  "jobTitle": "Buyer's Agent & New Home Construction Specialist",
-  "worksFor": [
-    { "@id": ORGANIZATION_ID },
-    { "@id": BHHS_ORGANIZATION_ID }
-  ],
-  "mainEntityOfPage": { "@id": REAL_ESTATE_AGENT_ID }
 };
 
 const PLACE_SCHEMA = {
@@ -339,14 +313,6 @@ class MyDocument extends Document {
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(REAL_ESTATE_AGENT_SCHEMA) }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(AGENT_ALIAS_SCHEMA) }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON_ALIAS_SCHEMA) }}
           />
           <script
             type="application/ld+json"

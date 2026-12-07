@@ -580,8 +580,15 @@ const Community: NextPage = () => {
                     <div className="text-2xl mr-4">📍</div>
                     <div>
                       <h4 className="font-semibold text-gray-900">Address</h4>
-                      <p className="text-gray-600">Call for precise directions</p>
-                      <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+                      <p className="text-gray-700">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+                      <a
+                        href="https://www.google.com/maps/dir/?api=1&destination=8925+Vanhoy+Creek+St,+Las+Vegas,+NV+89166"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-600 hover:text-blue-700 text-sm font-medium"
+                      >
+                        Get directions
+                      </a>
                     </div>
                   </div>
                   <div className="flex items-start">

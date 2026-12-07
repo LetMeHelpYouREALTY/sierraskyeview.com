@@ -209,7 +209,7 @@ const Contact: NextPage = () => {
                 Office Hours and Availability
               </h3>
               <p className="text-lg text-gray-700 mb-6">
-                Dr. Jan Duffy is available to provide realtor service when buying a new home Monday through Friday from 9:00 AM to 6:00 PM, Saturday from 10:00 AM to 4:00 PM, and Sunday from 12:00 PM to 4:00 PM. She understands that buying a new home is a significant decision, and she's committed to being available when you need her. Whether you prefer to call, email, or schedule an in-person meeting, Dr. Jan is ready to help you with your Sierra at Skyeview Homes purchase in Skye Canyon, Northwest Las Vegas.
+                Dr. Jan Duffy is available to provide realtor service when buying a new home Monday through Sunday, 10:00 AM to 6:00 PM. She understands that buying a new home is a significant decision, and she&apos;s committed to being available when you need her. Whether you prefer to call, email, or schedule an in-person meeting, Dr. Jan is ready to help you with your Sierra at Skyeview Homes purchase in Skye Canyon, Northwest Las Vegas.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">
