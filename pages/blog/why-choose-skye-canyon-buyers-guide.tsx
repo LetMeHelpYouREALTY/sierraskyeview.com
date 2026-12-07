@@ -8,7 +8,7 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas | Sierra at Skyeview Blog</title>
+        <title>Why Choose Skye Canyon | Buyer's Guide</title>
         <meta name="description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, elevation benefits, and lifestyle advantages from buyer's agent Dr. Jan Duffy." />
         <meta property="og:title" content="Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas" />
         <meta property="og:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />

@@ -8,7 +8,7 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Complete Guide to Buying New Construction Homes in Las Vegas | Sierra at Skyeview Blog</title>
+        <title>Buying New Construction in Las Vegas | Guide</title>
         <meta name="description" content="Everything you need to know about buying new construction homes in Las Vegas. Expert tips from buyer's agent Dr. Jan Duffy on lot selection, negotiations, inspections, and closing." />
         <meta property="og:title" content="Complete Guide to Buying New Construction Homes in Las Vegas" />
         <meta property="og:description" content="Expert guide to buying new construction homes in Las Vegas. Learn about lot selection, negotiations, inspections, and closing from buyer's agent Dr. Jan Duffy." />

@@ -115,8 +115,8 @@ const QA: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Sierra at Skyeview FAQs | Realtor Service When Buying a New Home | Dr. Jan Duffy</title>
-        <meta name="description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston, zip code 89166. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home from buyer's agent Dr. Jan Duffy." />
+        <title>Sierra at Skyeview FAQs | Dr. Jan Duffy</title>
+        <meta name="description" content="Answers on pricing, HOA, amenities, and buying at Sierra at Skyeview in Skye Canyon, Las Vegas 89166." />
         <meta property="og:title" content="Sierra at Skyeview FAQs | Realtor Service" />
         <meta property="og:description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />

@@ -8,8 +8,8 @@ const FloorPlans: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Sierra at Skyeview Floor Plans | Available Homes | Northwest Las Vegas 89166</title>
-        <meta name="description" content="Browse Sierra at Skyeview Homes floor plans and available homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston, zip code 89166. View all floor plans, quick move-in homes, pricing, and availability. Realtor service when buying a new home from Dr. Jan Duffy." />
+        <title>Floor Plans | Sierra at Skyeview Homes 89166</title>
+        <meta name="description" content="Compare Sierra at Skyeview floor plans and available homes in Skye Canyon, Las Vegas 89166, with Dr. Jan Duffy." />
         <meta property="og:title" content="Sierra at Skyeview Floor Plans | Available Homes | Northwest Las Vegas" />
         <meta property="og:description" content="Browse Sierra at Skyeview Homes floor plans and available homes. Located in Skye Canyon near Mount Charleston. View floor plans, quick move-in homes, pricing, and real-time availability. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />

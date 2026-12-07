@@ -77,8 +77,8 @@ const HomesNearMountCharleston: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Homes Near Mount Charleston | Sierra at Skyeview | Northwest Las Vegas 89166</title>
-        <meta name="description" content="Homes near Mount Charleston at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas 89166. New construction homes at 3,000+ foot elevation with mountain views and cooler temperatures. Expert realtor service when buying a new home from buyer's agent Dr. Jan Duffy." />
+        <title>Homes Near Mount Charleston | Sierra at Skyeview</title>
+        <meta name="description" content="New homes near Mount Charleston at Sierra at Skyeview in Skye Canyon, Las Vegas 89166, with Dr. Jan Duffy." />
         <meta name="keywords" content="homes near Mount Charleston, Sierra at Skyeview Homes, Northwest Las Vegas homes, Skye Canyon 89166, 3,000 foot elevation homes, mountain view homes Las Vegas, realtor service when buying a new home, buyer's agent Mount Charleston area" />
         <meta property="og:title" content="Homes Near Mount Charleston | Sierra at Skyeview Northwest Las Vegas" />
         <meta property="og:description" content="Discover new construction homes near Mount Charleston at Sierra at Skyeview in Skye Canyon. Elevated living at 3,000+ feet with mountain views and cooler temperatures. Expert buyer representation from Dr. Jan Duffy." />

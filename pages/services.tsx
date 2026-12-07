@@ -97,8 +97,8 @@ const Services: NextPage = () => {
   return (
     <>
       <Head>
-        <title>New Construction Buyer's Agent Services | Sierra at Skyeview | Dr. Jan Duffy</title>
-        <meta name="description" content="Realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas from buyer's agent Dr. Jan Duffy. Located in Skye Canyon near Mount Charleston, zip code 89166. Expert new home construction guidance, buyer representation, and independent advocacy." />
+        <title>Buyer's Agent Services | Sierra at Skyeview</title>
+        <meta name="description" content="Independent buyer representation for Sierra at Skyeview new construction in Skye Canyon, Las Vegas 89166." />
         <meta name="keywords" content="realtor service when buying a new home, buyer's agent Sierra at Skyeview, new construction realtor, buyer representation Northwest Las Vegas, Skye Canyon realtor, 89166 real estate agent, Mount Charleston area realtor, new home construction guidance" />
         <meta property="og:title" content="New Construction Buyer's Agent Services | Sierra at Skyeview" />
         <meta property="og:description" content="Realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas from buyer's agent Dr. Jan Duffy. Located in Skye Canyon near Mount Charleston. Expert new home construction guidance and buyer representation." />

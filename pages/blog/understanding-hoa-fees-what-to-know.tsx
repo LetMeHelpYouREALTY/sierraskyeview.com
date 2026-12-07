@@ -8,7 +8,7 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Understanding HOA Fees: What to Know Before Buying | Sierra at Skyeview Blog</title>
+        <title>HOA Fees Guide | Sierra at Skyeview</title>
         <meta name="description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, what to expect, and how to budget for HOA costs." />
         <meta property="og:title" content="Understanding HOA Fees: What to Know Before Buying" />
         <meta property="og:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />

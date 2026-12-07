@@ -61,8 +61,8 @@ const Blog: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Real Estate Blog & Resources | Sierra at Skyeview Homes | Dr. Jan Duffy</title>
-        <meta name="description" content="Expert real estate guides, buyer resources, and neighborhood information for Sierra at Skyeview Homes in Northwest Las Vegas. Learn about new construction, Skye Canyon, and the home buying process from buyer's agent Dr. Jan Duffy." />
+        <title>Buyer Blog | Sierra at Skyeview Homes</title>
+        <meta name="description" content="Guides on new construction, Skye Canyon, and buying at Sierra at Skyeview from Dr. Jan Duffy." />
         <meta name="keywords" content="Las Vegas real estate blog, new construction buyer guide, Skye Canyon neighborhood guide, home buying resources, realtor service when buying a new home, buyer's agent Las Vegas" />
         <meta property="og:title" content="Real Estate Blog & Resources | Sierra at Skyeview Homes" />
         <meta property="og:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes. Learn about new construction, Skye Canyon, and the home buying process." />

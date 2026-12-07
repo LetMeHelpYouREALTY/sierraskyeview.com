@@ -8,7 +8,7 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>New Construction vs. Resale: Which is Right for You? | Sierra at Skyeview Blog</title>
+        <title>New Construction vs Resale | Buyer Guide</title>
         <meta name="description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget. Expert guidance from buyer's agent Dr. Jan Duffy." />
         <meta property="og:title" content="New Construction vs. Resale: Which is Right for You?" />
         <meta property="og:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
