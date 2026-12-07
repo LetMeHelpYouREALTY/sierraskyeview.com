@@ -5,6 +5,7 @@ import { useState } from "react";
 import Image from "next/image";
 
 import { AreaFacts, DrJanTake, HomesForSaleNearYou, QABlock } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 
 const COMMUNITY_QA = [
   {
@@ -48,13 +49,13 @@ const Community: NextPage = () => {
         <meta name="keywords" content="Sierra at Skyeview community, Skye Canyon amenities, Northwest Las Vegas master-planned community, Mount Charleston area homes, 89166 community, Skye Canyon lifestyle, realtor service when buying a new home, Skye Canyon parks and trails" />
         <meta property="og:title" content="Skye Canyon Community Guide | Sierra at Skyeview" />
         <meta property="og:description" content="Discover Sierra at Skyeview Homes community in Skye Canyon, Northwest Las Vegas near Mount Charleston. Master-planned community with premium amenities. Expert realtor service when buying a new home." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-community-park.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/community" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Skye Canyon Community Guide | Sierra at Skyeview" />
         <meta name="twitter:description" content="Discover Sierra at Skyeview Homes community in Skye Canyon, Northwest Las Vegas. Master-planned community with premium amenities, parks, and neighborhood schools." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-community-park.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/community" />
         
         {/* Breadcrumb Schema */}
@@ -123,9 +124,8 @@ const Community: NextPage = () => {
         </section>
 
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+        <CommunityHero image="communityPark" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-6">
               Skye Canyon Community: Premier Master-Planned Living in Northwest Las Vegas
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
@@ -144,8 +144,7 @@ const Community: NextPage = () => {
                 🏠 See What's Available in Sierra Skyeview
               </a>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="community" />
         <div className="max-w-4xl mx-auto px-4">
           <DrJanTake />

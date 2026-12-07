@@ -10,6 +10,7 @@ import {
   type QA,
 } from "../components/standard";
 import { SiteFooter, SiteHeader } from "../components/standard/SiteChrome";
+import { CommunityHero } from "../components/CommunityHero";
 
 const CAMPAIGN = "sell-your-home-to-buy-at-sierra-skyeview";
 const LISTING_CONSULTATION_BASE =
@@ -50,7 +51,7 @@ const SellToBuySierra: NextPage = () => {
           property="og:description"
           content="Coordinate your resale timeline with a new Century Communities home at Sierra at Skyeview in Skye Canyon (89166). Listing strategy from buyer's agent Dr. Jan Duffy."
         />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={`${SITE_URL}/sell-your-home-to-buy-at-sierra-skyeview`} />
         <meta name="twitter:card" content="summary_large_image" />
@@ -59,7 +60,7 @@ const SellToBuySierra: NextPage = () => {
           name="twitter:description"
           content="Coordinate your resale timeline with a new Century Communities home at Sierra at Skyeview in Skye Canyon (89166)."
         />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-golden-hour-street.jpg" />
         <link
           rel="canonical"
           href={`${SITE_URL}/sell-your-home-to-buy-at-sierra-skyeview`}
@@ -91,12 +92,21 @@ const SellToBuySierra: NextPage = () => {
 
       <SiteHeader campaign={CAMPAIGN} />
 
-      <main className="pt-20 bg-white text-stone-800">
-        <article className="max-w-4xl mx-auto px-4 py-12">
-          <p className="lux-eyebrow">Sell &amp; Buy Coordination · Skye Canyon 89166</p>
-          <h1 className="lux-h1 text-stone-900 mb-6">
+      <main className="pt-16 bg-white text-stone-800">
+        <CommunityHero image="goldenHourStreet" size="standard" align="center">
+          <p className="text-xs uppercase tracking-[0.25em] mb-4 text-stone-200">
+            Sell &amp; Buy Coordination · Skye Canyon 89166
+          </p>
+          <h1 className="lux-h1 text-white mb-6">
             Sell your current home to buy at Sierra at Skyeview
           </h1>
+          <p className="text-lg md:text-xl max-w-3xl mx-auto text-stone-100 mb-8">
+            Map your resale closing date backward so you can reserve a Sierra at Skyeview home
+            without moving twice—guided by buyer&apos;s agent Dr. Jan Duffy in Skye Canyon 89166.
+          </p>
+        </CommunityHero>
+
+        <article className="max-w-4xl mx-auto px-4 py-12">
           <p className="text-lg text-stone-700 mb-6 leading-relaxed">
             When does your resale need to close so you can reserve a new two-story home at Sierra at
             Skyeview without moving twice? Dr. Jan Duffy maps that date backward—listing prep,

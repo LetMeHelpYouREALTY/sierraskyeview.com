@@ -5,6 +5,7 @@ import { useState } from "react";
 import Image from "next/image";
 
 import { HomesForSaleNearYou, MeetDrJan, QABlock } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 
 const CONTACT_QA = [
   {
@@ -76,7 +77,7 @@ const Contact: NextPage = () => {
         <meta name="keywords" content="contact Dr. Jan Duffy, realtor service when buying a new home, Sierra at Skyeview contact, buyer's agent contact, Skye Canyon realtor contact, Northwest Las Vegas real estate agent, 89166 realtor phone" />
         <meta property="og:title" content="Contact Dr. Jan Duffy | Sierra at Skyeview" />
         <meta property="og:description" content="Contact realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. Buyer's agent Dr. Jan Duffy provides expert real estate guidance." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <meta property="og:image:width" content="1086" />
         <meta property="og:image:height" content="724" />
         <meta property="og:type" content="website" />
@@ -84,7 +85,7 @@ const Contact: NextPage = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Contact Dr. Jan Duffy | Sierra at Skyeview" />
         <meta name="twitter:description" content="Call or email Dr. Jan Duffy for Sierra at Skyeview Homes buyer representation." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/contact" />
         {/* Breadcrumb Schema */}
         <script
@@ -152,26 +153,13 @@ const Contact: NextPage = () => {
         </section>
 
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+        <CommunityHero image="clusterDrive" size="standard" align="center">
+<h1 className="text-4xl md:text-5xl font-bold mb-6">
               Contact Dr. Jan Duffy for Expert Realtor Service When Buying a New Home
             </h1>
               <p className="text-xl mb-8 max-w-3xl mx-auto">
                 Ready to start your new home journey? Get in touch with Dr. Jan Duffy for expert realtor service when buying a new home at Sierra at Skyeview Homes in Skye Canyon, Northwest Las Vegas. Get VIP access and expert guidance throughout your new construction purchase.
               </p>
-            <div className="flex justify-center mb-8">
-              <Image
-                src="/design 04_new 2.jpg"
-                alt="Contact portrait of Dr. Jan Duffy"
-                width={220}
-                height={220}
-                className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-white shadow-xl"
-                priority={false}
-                loading="lazy"
-                unoptimized
-              />
-            </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:7029034687" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
                 📞 Call NOW: (702) 903-4687
@@ -180,8 +168,7 @@ const Contact: NextPage = () => {
                 📧 Email Dr. Jan
               </a>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="contact" />
         <MeetDrJan campaign="contact" />
 

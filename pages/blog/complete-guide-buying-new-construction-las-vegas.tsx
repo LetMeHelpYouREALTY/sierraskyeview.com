@@ -12,13 +12,13 @@ const BlogPost: NextPage = () => {
         <meta name="description" content="Everything you need to know about buying new construction homes in Las Vegas. Expert tips from buyer's agent Dr. Jan Duffy on lot selection, negotiations, inspections, and closing." />
         <meta property="og:title" content="Buying New Construction in Las Vegas | Guide" />
         <meta property="og:description" content="Expert guide to buying new construction homes in Las Vegas. Learn about lot selection, negotiations, inspections, and closing from buyer's agent Dr. Jan Duffy." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/complete-guide-buying-new-construction-las-vegas" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Buying New Construction in Las Vegas | Guide" />
         <meta name="twitter:description" content="Expert guide to buying new construction homes in Las Vegas. Learn about lot selection, negotiations, and closing from buyer's agent Dr. Jan Duffy." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/complete-guide-buying-new-construction-las-vegas" />
         
         {/* Article Schema */}
@@ -34,7 +34,7 @@ const BlogPost: NextPage = () => {
               },
               "headline": "Complete Guide to Buying New Construction Homes in Las Vegas",
               "description": "Everything you need to know about buying new construction homes in Las Vegas, from lot selection to closing.",
-              "image": "https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg",
+              "image": "https://www.sierraskyeview.com/heroes/hero-cluster-drive.jpg",
               "author": {
                 "@type": "Person",
                 "name": "Dr. Jan Duffy",
@@ -113,8 +113,8 @@ const BlogPost: NextPage = () => {
 
           <div className="relative h-96 mb-8 rounded-lg overflow-hidden">
             <Image
-              src="/9026-rimerton-street-exterior.jpg"
-              alt="New construction home at Sierra at Skyeview Homes"
+              src="/heroes/hero-cluster-drive.jpg"
+              alt="Sierra at Skyeview cluster homes on a private drive in Skye Canyon"
               fill
               className="object-cover"
               priority

@@ -6,6 +6,7 @@ import { useState, useEffect } from "react";
 import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
 
 import { HomesForSaleNearYou } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 const Services: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -102,7 +103,7 @@ const Services: NextPage = () => {
         <meta name="keywords" content="realtor service when buying a new home, buyer's agent Sierra at Skyeview, new construction realtor, buyer representation Northwest Las Vegas, Skye Canyon realtor, 89166 real estate agent, Mount Charleston area realtor, new home construction guidance" />
         <meta property="og:title" content="Buyer's Agent Services | Sierra at Skyeview" />
         <meta property="og:description" content="Realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas from buyer's agent Dr. Jan Duffy. Located in Skye Canyon near Mount Charleston. Expert new home construction guidance and buyer representation." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-community-pool.jpg" />
         <meta property="og:image:width" content="1086" />
         <meta property="og:image:height" content="724" />
         <meta property="og:type" content="website" />
@@ -110,7 +111,7 @@ const Services: NextPage = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Buyer's Agent Services | Sierra at Skyeview" />
         <meta name="twitter:description" content="Explore Dr. Jan Duffy's new construction services and buyer representation." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-community-pool.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/services" />
         <script
           type="application/ld+json"
@@ -215,28 +216,15 @@ const Services: NextPage = () => {
 
       <main className="pt-16">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4">
-            <div className="flex flex-col items-center text-center">
+        <CommunityHero image="communityPool" size="standard" align="center">
+<div className="flex flex-col items-center text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               New Construction Buyer&apos;s Agent Services in Skye Canyon
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Expert guidance from Dr. Jan Duffy for all your real estate needs. Specializing in <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new home construction</Link>, buyer representation, and Buyer's Agent services for <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link> in <Link href="/community" className="text-blue-300 hover:text-blue-200 underline">Skye Canyon</Link>.
             </p>
-              <div className="flex justify-center mb-8">
-                <Image
-                  src="/design 04_new 2.jpg"
-                  alt="Dr. Jan Duffy portrait"
-                  width={220}
-                  height={220}
-                  className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-white shadow-xl"
-                  priority={false}
-                  loading="lazy"
-                  unoptimized
-                />
-              </div>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:7029034687" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
                 📞 Call NOW: (702) 903-4687
               </a>
@@ -245,8 +233,7 @@ const Services: NextPage = () => {
               </a>
             </div>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="services" />
 
 

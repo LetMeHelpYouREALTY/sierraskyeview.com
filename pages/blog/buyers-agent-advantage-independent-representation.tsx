@@ -13,13 +13,13 @@ const BlogPost: NextPage = () => {
         <meta name="description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests, negotiates on your behalf, and provides expert guidance." />
         <meta property="og:title" content="Buyer's Agent Advantage | Sierra at Skyeview" />
         <meta property="og:description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-twilight-home.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/buyers-agent-advantage-independent-representation" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Buyer's Agent Advantage | Sierra at Skyeview" />
         <meta name="twitter:description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-twilight-home.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/buyers-agent-advantage-independent-representation" />
         
         {/* Article Schema */}
@@ -35,7 +35,7 @@ const BlogPost: NextPage = () => {
               },
               "headline": "The Buyer's Agent Advantage: Why You Need Independent Representation",
               "description": "Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how buyer's agents protect your interests and provide expert guidance.",
-              "image": "https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg",
+              "image": "https://www.sierraskyeview.com/heroes/hero-twilight-home.jpg",
               "author": {
                 "@type": "Person",
                 "name": "Dr. Jan Duffy",
@@ -114,8 +114,8 @@ const BlogPost: NextPage = () => {
 
           <div className="relative h-96 mb-8 rounded-lg overflow-hidden">
             <Image
-              src="/9026-rimerton-master-bedroom-real.jpg"
-              alt="Elegant master bedroom at Sierra at Skyeview Homes"
+              src="/heroes/hero-twilight-home.jpg"
+              alt="Twilight exterior of a Sierra at Skyeview home in Skye Canyon"
               fill
               className="object-cover"
               priority

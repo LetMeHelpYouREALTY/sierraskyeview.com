@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 
 import { HomesForSaleNearYou } from "../components/standard";
+import { CommunityHero } from "../components/CommunityHero";
 const NorthwestLasVegasNewHomes: NextPage = () => {
   const [showMobileCTA, setShowMobileCTA] = useState(false);
 
@@ -82,13 +83,13 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
         <meta name="keywords" content="Northwest Las Vegas new homes, Sierra at Skyeview Homes, new construction Northwest Las Vegas, Skye Canyon 89166, Northwest Las Vegas real estate, realtor service when buying a new home, buyer's agent Northwest Las Vegas" />
         <meta property="og:title" content="Northwest Las Vegas New Homes | Sierra at Skyeview Skye Canyon" />
         <meta property="og:description" content="Discover new construction homes in Northwest Las Vegas at Sierra at Skyeview in Skye Canyon. Elevated living at 3,000+ feet with premium finishes and expert buyer representation from Dr. Jan Duffy." />
-        <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta property="og:image" content="https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/northwest-las-vegas-new-homes" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Northwest Las Vegas New Homes | Sierra at Skyeview" />
         <meta name="twitter:description" content="Sierra at Skyeview new construction homes in Skye Canyon, Northwest Las Vegas 89166 with buyer's agent Dr. Jan Duffy." />
-        <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
+        <meta name="twitter:image" content="https://www.sierraskyeview.com/heroes/hero-mountain-vista.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/northwest-las-vegas-new-homes" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -123,17 +124,8 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
 
       <main className="pt-16">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4">
-            <div className="text-center">
-              <Image
-                src="/9026-rimerton-street-exterior.jpg"
-                alt="Northwest Las Vegas new construction at Sierra at Skyeview in Skye Canyon 89166"
-                width={1200}
-                height={600}
-                className="w-full max-w-4xl mx-auto h-56 md:h-72 object-cover rounded-lg shadow-lg mb-8"
-                priority
-              />
+        <CommunityHero image="mountainVista" size="standard" align="center">
+<div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Northwest Las Vegas New Homes | Sierra at Skyeview Skye Canyon
               </h1>
@@ -149,8 +141,7 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
                 </a>
               </div>
             </div>
-          </div>
-        </section>
+        </CommunityHero>
         <HomesForSaleNearYou campaign="northwest-las-vegas-new-homes" />
 
 
