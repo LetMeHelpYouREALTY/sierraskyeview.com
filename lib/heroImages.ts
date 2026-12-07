@@ -35,35 +35,3 @@ export const HERO_IMAGES = {
 } as const;
 
 export type HeroImageKey = keyof typeof HERO_IMAGES;
-
-/** Sensible defaults so every public page gets a distinct community view. */
-export const PAGE_HERO: Record<string, HeroImageKey> = {
-  "/": "goldenHourStreet",
-  "/about": "twilightHome",
-  "/blog": "desertTrail",
-  "/community": "communityPark",
-  "/contact": "clusterDrive",
-  "/floor-plans": "clusterDrive",
-  "/homes-near-mount-charleston": "mountainVista",
-  "/mortgage-calculator": "twilightHome",
-  "/new-build-homes": "goldenHourStreet",
-  "/northwest-las-vegas-new-homes": "mountainVista",
-  "/qa": "communityPark",
-  "/quick-move-in": "clusterDrive",
-  "/reviews": "communityPool",
-  "/sell-your-home-to-buy-at-sierra-skyeview": "goldenHourStreet",
-  "/services": "communityPool",
-  "/model-1602": "clusterDrive",
-  "/model-1708": "goldenHourStreet",
-  "/model-1965": "twilightHome",
-  "/blog/buyers-agent-advantage-independent-representation": "twilightHome",
-  "/blog/complete-guide-buying-new-construction-las-vegas": "clusterDrive",
-  "/blog/new-construction-vs-resale-which-right-for-you": "goldenHourStreet",
-  "/blog/understanding-hoa-fees-what-to-know": "communityPark",
-  "/blog/why-choose-skye-canyon-buyers-guide": "mountainVista",
-};
-
-export function heroForPath(path: string) {
-  const key = PAGE_HERO[path] ?? "goldenHourStreet";
-  return HERO_IMAGES[key];
-}

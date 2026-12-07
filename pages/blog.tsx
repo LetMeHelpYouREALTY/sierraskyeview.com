@@ -158,7 +158,7 @@ const Blog: NextPage = () => {
 <h1 className="text-4xl md:text-5xl font-bold mb-4">
               Real Estate Blog & Buyer Resources
             </h1>
-            <p className="text-xl text-blue-100 max-w-3xl">
+            <p className="text-xl text-stone-100 max-w-3xl mx-auto">
               Expert guides, tips, and resources to help you navigate the home buying process at Sierra at Skyeview Homes in Skye Canyon, Northwest Las Vegas.
             </p>
         </CommunityHero>
