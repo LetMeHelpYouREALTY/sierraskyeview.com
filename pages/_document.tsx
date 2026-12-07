@@ -3,6 +3,7 @@ import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
 import { SKYE_CANYON_PARK_GEO } from "../lib/areaFacts";
 import {
   AGENT_ID,
+  BHHS_ORGANIZATION_ID,
   BUSINESS_ID,
   ORGANIZATION_ID,
   PERSON_ID,
@@ -24,6 +25,23 @@ const ORGANIZATION_SCHEMA = {
     "contactType": "customer service",
     "areaServed": SIERRA_AT_SKYEVIEW_AREA_SERVED,
     "availableLanguage": ["English"]
+  }
+};
+
+/** Brokerage NAP for GBP/footer alignment (visible BHHS Nevada Properties). */
+const BHHS_ORGANIZATION_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": BHHS_ORGANIZATION_ID,
+  "name": "Berkshire Hathaway HomeServices Nevada Properties",
+  "url": "https://www.bhhsnv.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8925 Vanhoy Creek St.",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89166",
+    "addressCountry": "US"
   }
 };
 
@@ -65,7 +83,11 @@ const REAL_ESTATE_AGENT_SCHEMA = {
   "image": `${SITE_URL}/dr-jan-duffy-headshot.jpg`,
   "jobTitle": "Buyer's Agent & New Home Construction Specialist",
   "url": `${SITE_URL}/about`,
-  "worksFor": { "@id": ORGANIZATION_ID },
+  "worksFor": [
+    { "@id": ORGANIZATION_ID },
+    { "@id": BHHS_ORGANIZATION_ID }
+  ],
+  "memberOf": { "@id": BHHS_ORGANIZATION_ID },
   "telephone": "+1-702-903-4687",
   "email": "DrDuffy@SierraSkyeview.com",
   "address": {
@@ -189,7 +211,10 @@ const PERSON_ALIAS_SCHEMA = {
   "name": "Dr. Jan Duffy",
   "url": `${SITE_URL}/about`,
   "jobTitle": "Buyer's Agent & New Home Construction Specialist",
-  "worksFor": { "@id": ORGANIZATION_ID },
+  "worksFor": [
+    { "@id": ORGANIZATION_ID },
+    { "@id": BHHS_ORGANIZATION_ID }
+  ],
   "mainEntityOfPage": { "@id": REAL_ESTATE_AGENT_ID }
 };
 
@@ -298,6 +323,10 @@ class MyDocument extends Document {
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_SCHEMA) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(BHHS_ORGANIZATION_SCHEMA) }}
           />
           <script
             type="application/ld+json"

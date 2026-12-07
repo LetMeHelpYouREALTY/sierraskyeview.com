@@ -118,7 +118,7 @@ const MortgageCalculator: NextPage = () => {
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Mortgage Calculator
+              Sierra at Skyeview Mortgage Calculator | Las Vegas 89166
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Calculate your monthly mortgage payment for <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link>. Get personalized estimates and expert guidance from <Link href="/about" className="text-blue-300 hover:text-blue-200 underline">Dr. Jan Duffy</Link>. Explore <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new construction homes</Link> and <Link href="/quick-move-in" className="text-blue-300 hover:text-blue-200 underline">quick move-in opportunities</Link>.

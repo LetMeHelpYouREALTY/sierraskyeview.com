@@ -219,7 +219,7 @@ const Services: NextPage = () => {
           <div className="max-w-7xl mx-auto px-4">
             <div className="flex flex-col items-center text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Professional Real Estate Services
+              New Construction Buyer&apos;s Agent Services in Skye Canyon
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Expert guidance from Dr. Jan Duffy for all your real estate needs. Specializing in <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new home construction</Link>, buyer representation, and Buyer's Agent services for <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link> in <Link href="/community" className="text-blue-300 hover:text-blue-200 underline">Skye Canyon</Link>.

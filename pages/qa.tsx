@@ -17,11 +17,11 @@ const QA: NextPage = () => {
     },
     {
       question: "Is Skye Canyon a gated community?",
-      answer: "Skye Canyon spans 1,700 acres with multiple neighborhoods, each with its own entrance and access setup. Sierra at Skyeview is one neighborhood within the master plan—confirm current community access features with Dr. Jan Duffy when you schedule a visit."
+      answer: "Skye Canyon spans 1,000 acres with multiple neighborhoods, each with its own entrance and access setup. Sierra at Skyeview is one neighborhood within the master plan—confirm current community access features with Dr. Jan Duffy when you schedule a visit."
     },
     {
       question: "What amenities are available in Skye Canyon?",
-      answer: "Skye Canyon features a recreation center, fitness center, beautiful parks and walking trails throughout the 1,700-acre community, sports courts and fields, splash pads, and convenient access to neighborhood schools. The community is designed for active living with a focus on work-life balance, well-being, and outdoor recreation."
+      answer: "Skye Canyon features a recreation center, fitness center, beautiful parks and walking trails throughout the 1,000-acre community, sports courts and fields, splash pads, and convenient access to neighborhood schools. The community is designed for active living with a focus on work-life balance, well-being, and outdoor recreation."
     },
     {
       question: "How many homes will be in Skye Canyon when completed?",
@@ -196,7 +196,7 @@ const QA: NextPage = () => {
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Frequently Asked Questions
+              Sierra at Skyeview FAQs for Northwest Las Vegas Buyers
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Get answers to the most common questions about <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link>, <Link href="/community" className="text-blue-300 hover:text-blue-200 underline">community amenities</Link>, pricing, and the home buying process with <Link href="/about" className="text-blue-300 hover:text-blue-200 underline">Dr. Jan Duffy</Link>. Explore <Link href="/services" className="text-blue-300 hover:text-blue-200 underline">buyer representation services</Link> and <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new construction homes</Link>.

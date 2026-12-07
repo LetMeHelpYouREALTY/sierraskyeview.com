@@ -142,7 +142,7 @@ const BlogPost: NextPage = () => {
               Master-Planned Community Excellence
             </h2>
             <p className="text-white mb-4">
-              Skye Canyon spans 1,700 acres of thoughtfully designed living space. This isn't just a collection of homes—it's a carefully planned community where every detail has been considered to enhance residents' quality of life. The master plan includes:
+              Skye Canyon spans 1,000 acres of thoughtfully designed living space. This isn't just a collection of homes—it's a carefully planned community where every detail has been considered to enhance residents' quality of life. The master plan includes:
             </p>
             <ul className="list-disc pl-6 mb-4 text-white space-y-2">
               <li><strong>Stunning Central Clubhouse:</strong> A beautiful clubhouse serving as the heart of community life</li>
@@ -214,7 +214,7 @@ const BlogPost: NextPage = () => {
               Skye Canyon appeals to a diverse range of buyers:
             </p>
             <ul className="list-disc pl-6 mb-4 text-white space-y-2">
-              <li><strong>Outdoor lifestyle:</strong> Parks, trails, and recreation centers across the 1,700-acre master plan</li>
+              <li><strong>Outdoor lifestyle:</strong> Parks, trails, and recreation centers across the 1,000-acre master plan</li>
               <li><strong>Commuters:</strong> U.S. 95 access toward the rest of Las Vegas</li>
               <li><strong>Outdoor Enthusiasts:</strong> Proximity to Mount Charleston and extensive trail system</li>
               <li><strong>New construction:</strong> Current builder collections with modern features</li>

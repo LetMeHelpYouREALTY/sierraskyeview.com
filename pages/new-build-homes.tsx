@@ -330,7 +330,7 @@ const NewBuildHomes: NextPage = () => {
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Skye Canyon Master-Planned Community</h3>
                 <p className="text-gray-600 mb-4">
-                  The Sierra at Skyeview Area is part of <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon's 1,700-acre master-planned community</Link>, offering residents access to world-class amenities, beautiful mountain views, and a vibrant community lifestyle that's unmatched in the Las Vegas Valley.
+                  The Sierra at Skyeview Area is part of <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon's 1,000-acre master-planned community</Link>, offering residents access to world-class amenities, beautiful mountain views, and a vibrant community lifestyle that's unmatched in the Las Vegas Valley.
                 </p>
                 <p className="text-gray-600 mb-6">
                   Sierra at Skyeview Area features parks, trails, recreational facilities, neighborhood schools, and a stunning central clubhouse. Residents enjoy a perfect balance of suburban tranquility and urban convenience, with easy access to shopping, dining, and entertainment throughout Las Vegas. Learn more about <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon community amenities</Link> and <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">available homes</Link>.

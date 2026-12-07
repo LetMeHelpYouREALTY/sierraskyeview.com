@@ -126,6 +126,14 @@ const HomesNearMountCharleston: NextPage = () => {
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center">
+              <Image
+                src="/9026-rimerton-street-exterior.jpg"
+                alt="Sierra at Skyeview home in Skye Canyon near Mount Charleston, Northwest Las Vegas 89166"
+                width={1200}
+                height={600}
+                className="w-full max-w-4xl mx-auto h-56 md:h-72 object-cover rounded-lg shadow-lg mb-8"
+                priority
+              />
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Homes Near Mount Charleston | Sierra at Skyeview Northwest Las Vegas
               </h1>

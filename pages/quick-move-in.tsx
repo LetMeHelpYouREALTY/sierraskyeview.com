@@ -334,7 +334,7 @@ const QuickMoveIn: NextPage = () => {
                     <div className="text-2xl mr-4">🏞️</div>
                     <div>
                       <h4 className="text-lg font-semibold mb-2">Skye Canyon Master-Planned Community</h4>
-                      <p className="text-gray-300">Part of a 1,700-acre master-planned community with parks, trails, recreational facilities, and neighborhood schools.</p>
+                      <p className="text-gray-300">Part of a 1,000-acre master-planned community with parks, trails, recreational facilities, and neighborhood schools.</p>
                     </div>
                   </div>
                   <div className="flex items-start">

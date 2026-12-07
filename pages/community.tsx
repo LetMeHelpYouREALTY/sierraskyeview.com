@@ -9,7 +9,7 @@ import { AreaFacts, DrJanTake, HomesForSaleNearYou, QABlock } from "../component
 const COMMUNITY_QA = [
   {
     q: "What makes Skye Canyon a distinct master-planned community for new construction?",
-    a: "Skye Canyon is a 1,700-acre master-planned community in Northwest Las Vegas offering Skye Canyon Park, the Skye Center, Skye Fitness, parks, trails, neighborhood schools, and community programming. Located at 3,000+ foot elevation with cooler temperatures and mountain views, Sierra at Skyeview Homes offers new two-story construction inside Skye Canyon.",
+    a: "Skye Canyon is a 1,000-acre master-planned community in Northwest Las Vegas offering Skye Canyon Park, the Skye Center, Skye Fitness, parks, trails, neighborhood schools, and community programming. Located at 3,000+ foot elevation with cooler temperatures and mountain views, Sierra at Skyeview Homes offers new two-story construction inside Skye Canyon.",
   },
   {
     q: "What amenities are available in Skye Canyon?",
@@ -25,7 +25,7 @@ const Community: NextPage = () => {
   const amenities = [
     { icon: "🏞️", title: "Recreation Center", description: "A recreational playground with inspiring scenery and an emotionally appealing setting" },
     { icon: "🏊", title: "Fitness Center", description: "State-of-the-art fitness facilities for active living and wellness" },
-    { icon: "🏃", title: "Parks & Trails", description: "Beautiful parks and walking trails throughout the 1,700-acre community" },
+    { icon: "🏃", title: "Parks & Trails", description: "Beautiful parks and walking trails throughout the 1,000-acre community" },
     { icon: "🏀", title: "Sports Courts & Fields", description: "Sports courts and fields for active living and community engagement" },
     { icon: "🎯", title: "Splash Pads", description: "Splash pads and water features for all ages" },
     { icon: "🏫", title: "Neighborhood Schools", description: "Convenient access to local schools within the community" }
@@ -44,7 +44,7 @@ const Community: NextPage = () => {
     <>
       <Head>
         <title>Sierra at Skyeview Community | Skye Canyon Near Mount Charleston | Northwest Las Vegas 89166</title>
-        <meta name="description" content="Discover Sierra at Skyeview Homes community in Skye Canyon, Northwest Las Vegas near Mount Charleston, zip code 89166. Located in a 1,700-acre master-planned community with resort-style amenities, parks, and CCSD school zones. Realtor service when buying a new home from buyer's agent Dr. Jan Duffy." />
+        <meta name="description" content="Discover Sierra at Skyeview Homes community in Skye Canyon, Northwest Las Vegas near Mount Charleston, zip code 89166. Located in a 1,000-acre master-planned community with resort-style amenities, parks, and CCSD school zones. Realtor service when buying a new home from buyer's agent Dr. Jan Duffy." />
         <meta name="keywords" content="Sierra at Skyeview community, Skye Canyon amenities, Northwest Las Vegas master-planned community, Mount Charleston area homes, 89166 community, Skye Canyon lifestyle, realtor service when buying a new home, Skye Canyon parks and trails" />
         <meta property="og:title" content="Sierra at Skyeview Community | Skye Canyon Near Mount Charleston" />
         <meta property="og:description" content="Discover Sierra at Skyeview Homes community in Skye Canyon, Northwest Las Vegas near Mount Charleston. Master-planned community with premium amenities. Expert realtor service when buying a new home." />
@@ -129,7 +129,7 @@ const Community: NextPage = () => {
               Skye Canyon Community: Premier Master-Planned Living in Northwest Las Vegas
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Discover new Skyeview homes for sale in Las Vegas, NV, at Sierra at Skyeview Homes! Offering exciting, two-story Homes with up to 1,965 square feet, <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link> is the perfect place to plant roots. Residents enjoy incredible amenities at this 1,700-acre neighborhood, from a stunning central clubhouse to pools, parks, playgrounds, and much more. Explore <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new construction homes</Link> and <Link href="/quick-move-in" className="text-blue-300 hover:text-blue-200 underline">quick move-in opportunities</Link>.
+              Discover new Skyeview homes for sale in Las Vegas, NV, at Sierra at Skyeview Homes! Offering exciting, two-story Homes with up to 1,965 square feet, <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link> is the perfect place to plant roots. Residents enjoy incredible amenities at this 1,000-acre neighborhood, from a stunning central clubhouse to pools, parks, playgrounds, and much more. Explore <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new construction homes</Link> and <Link href="/quick-move-in" className="text-blue-300 hover:text-blue-200 underline">quick move-in opportunities</Link>.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:7029034687" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
@@ -162,14 +162,14 @@ const Community: NextPage = () => {
             
             <div className="prose prose-lg max-w-none mb-12">
               <p className="text-lg text-gray-700 mb-6">
-                <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">Sierra at Skyeview Homes</Link> is located within <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon</Link>, a premier 1,700-acre master-planned community in Northwest Las Vegas, zip code 89166. This master-planned community represents one of the most thoughtfully designed residential developments in the region, offering a comprehensive lifestyle that combines natural beauty, modern amenities, and a strong sense of community. Located at 3,000+ foot elevation with stunning mountain views and cooler temperatures, Skye Canyon provides a unique living experience that's increasingly sought after by homebuyers in Northwest Las Vegas. <Link href="/about" className="text-blue-600 hover:text-blue-700 underline">Dr. Jan Duffy</Link> provides expert realtor service when buying a new home, helping buyers understand the exceptional value and lifestyle benefits of living in Skye Canyon.
+                <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">Sierra at Skyeview Homes</Link> is located within <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon</Link>, a premier 1,000-acre master-planned community in Northwest Las Vegas, zip code 89166. This master-planned community represents one of the most thoughtfully designed residential developments in the region, offering a comprehensive lifestyle that combines natural beauty, modern amenities, and a strong sense of community. Located at 3,000+ foot elevation with stunning mountain views and cooler temperatures, Skye Canyon provides a unique living experience that's increasingly sought after by homebuyers in Northwest Las Vegas. <Link href="/about" className="text-blue-600 hover:text-blue-700 underline">Dr. Jan Duffy</Link> provides expert realtor service when buying a new home, helping buyers understand the exceptional value and lifestyle benefits of living in Skye Canyon.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">
                 Master-Planned Community Excellence
               </h3>
               <p className="text-lg text-gray-700 mb-6">
-                Skye Canyon's master-planned approach ensures thoughtful development, quality infrastructure, and long-term value appreciation. The 1,700-acre community is designed to preserve natural beauty while providing modern conveniences, creating a balance between development and environmental stewardship. This master-planned approach includes comprehensive amenities, nearby public schools, parks, trails, and recreational facilities that enhance quality of life. The community's design philosophy focuses on creating neighborhoods that foster connection, wellness, and active living. This commitment to master-planned excellence makes Skye Canyon one of the most desirable communities in Northwest Las Vegas for buyers seeking new construction homes with comprehensive lifestyle benefits.
+                Skye Canyon's master-planned approach ensures thoughtful development, quality infrastructure, and long-term value appreciation. The 1,000-acre community is designed to preserve natural beauty while providing modern conveniences, creating a balance between development and environmental stewardship. This master-planned approach includes comprehensive amenities, nearby public schools, parks, trails, and recreational facilities that enhance quality of life. The community's design philosophy focuses on creating neighborhoods that foster connection, wellness, and active living. This commitment to master-planned excellence makes Skye Canyon one of the most desirable communities in Northwest Las Vegas for buyers seeking new construction homes with comprehensive lifestyle benefits.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">
@@ -197,7 +197,7 @@ const Community: NextPage = () => {
                 Community Amenities
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl mx-auto">
-                A recreational playground with inspiring scenery and an emotionally appealing setting, Skye Canyon's 1,700 acres are designed for a more engaged community—where work-life balance, a sense of well-being, and a vital active life are the norm. Living here, you'll enjoy incredible amenities. Explore <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">available homes</Link> in this premier community and learn about <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link>.
+                A recreational playground with inspiring scenery and an emotionally appealing setting, Skye Canyon's 1,000 acres are designed for a more engaged community—where work-life balance, a sense of well-being, and a vital active life are the norm. Living here, you'll enjoy incredible amenities. Explore <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">available homes</Link> in this premier community and learn about <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link>.
               </p>
             </div>
 
@@ -215,7 +215,7 @@ const Community: NextPage = () => {
               <div className="bg-gray-50 rounded-lg p-6 text-center">
                 <div className="text-3xl mb-3">🌳</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">Parks & Green Spaces</h3>
-                <p className="text-gray-600 text-sm">Beautiful parks throughout the 1,700-acre community</p>
+                <p className="text-gray-600 text-sm">Beautiful parks throughout the 1,000-acre community</p>
               </div>
               <div className="bg-gray-50 rounded-lg p-6 text-center">
                 <div className="text-3xl mb-3">🎪</div>
@@ -355,7 +355,7 @@ const Community: NextPage = () => {
                 🏘️ Community Features
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                The Sierra at Skyeview Area, located within Skye Canyon, offers an exceptional lifestyle in Skye Canyon's 1,700-acre master-planned community. A recreational playground with inspiring scenery and an emotionally appealing setting, Skye Canyon is designed for a more engaged community—where work-life balance, a sense of well-being, and a vital active life are the norm.
+                The Sierra at Skyeview Area, located within Skye Canyon, offers an exceptional lifestyle in Skye Canyon's 1,000-acre master-planned community. A recreational playground with inspiring scenery and an emotionally appealing setting, Skye Canyon is designed for a more engaged community—where work-life balance, a sense of well-being, and a vital active life are the norm.
               </p>
             </div>
 
@@ -379,7 +379,7 @@ const Community: NextPage = () => {
                 Prime Skye Canyon Location
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Strategically located in Skye Canyon's 1,700-acre master-planned community, the Sierra at Skyeview Area offers unparalleled access to recreation, entertainment, and convenience.
+                Strategically located in Skye Canyon's 1,000-acre master-planned community, the Sierra at Skyeview Area offers unparalleled access to recreation, entertainment, and convenience.
               </p>
             </div>
 
@@ -425,7 +425,7 @@ const Community: NextPage = () => {
                 🌳 Amenities & Lifestyle
               </h2>
               <p className="text-lg mb-8 max-w-3xl mx-auto">
-                A recreational playground with inspiring scenery and an emotionally appealing setting, Skye Canyon's 1,700 acres are designed for a more engaged community—where work-life balance, a sense of well-being, and a vital active life are the norm. Living here, you'll enjoy a recreation center, a fitness center, parks, trails, splash pads, sports courts and fields, neighborhood schools and more!
+                A recreational playground with inspiring scenery and an emotionally appealing setting, Skye Canyon's 1,000 acres are designed for a more engaged community—where work-life balance, a sense of well-being, and a vital active life are the norm. Living here, you'll enjoy a recreation center, a fitness center, parks, trails, splash pads, sports courts and fields, neighborhood schools and more!
               </p>
             </div>
 
@@ -494,7 +494,7 @@ const Community: NextPage = () => {
                 🗺️ Explore Skye Canyon Master Plan
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Discover the 1,700-acre master-planned community where the Sierra at Skyeview Area is located. This comprehensive map shows neighborhoods, amenities, schools, and recreational facilities throughout Skye Canyon.
+                Discover the 1,000-acre master-planned community where the Sierra at Skyeview Area is located. This comprehensive map shows neighborhoods, amenities, schools, and recreational facilities throughout Skye Canyon.
               </p>
             </div>
 
