@@ -8,15 +8,15 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Complete Guide to Buying New Construction Homes in Las Vegas | Sierra at Skyeview Blog</title>
+        <title>Buying New Construction in Las Vegas | Guide</title>
         <meta name="description" content="Everything you need to know about buying new construction homes in Las Vegas. Expert tips from buyer's agent Dr. Jan Duffy on lot selection, negotiations, inspections, and closing." />
-        <meta property="og:title" content="Complete Guide to Buying New Construction Homes in Las Vegas" />
+        <meta property="og:title" content="Buying New Construction in Las Vegas | Guide" />
         <meta property="og:description" content="Expert guide to buying new construction homes in Las Vegas. Learn about lot selection, negotiations, inspections, and closing from buyer's agent Dr. Jan Duffy." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/complete-guide-buying-new-construction-las-vegas" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Complete Guide to Buying New Construction Homes in Las Vegas" />
+        <meta name="twitter:title" content="Buying New Construction in Las Vegas | Guide" />
         <meta name="twitter:description" content="Expert guide to buying new construction homes in Las Vegas. Learn about lot selection, negotiations, and closing from buyer's agent Dr. Jan Duffy." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/complete-guide-buying-new-construction-las-vegas" />
@@ -50,7 +50,7 @@ const BlogPost: NextPage = () => {
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-12-04"
+              "dateModified": "2026-12-07"
             })
           }}
         />
@@ -267,7 +267,8 @@ const BlogPost: NextPage = () => {
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
-              <div className="flex items-center justify-center gap-4">
+              <div className="flex flex-col items-center text-center gap-2 px-4">
+                <p className="text-gray-400">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
               </div>
               <div className="flex items-center justify-center gap-2">

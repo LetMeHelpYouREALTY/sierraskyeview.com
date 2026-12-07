@@ -17,11 +17,11 @@ const QA: NextPage = () => {
     },
     {
       question: "Is Skye Canyon a gated community?",
-      answer: "Skye Canyon spans 1,700 acres with multiple neighborhoods, each with its own entrance and access setup. Sierra at Skyeview is one neighborhood within the master plan—confirm current community access features with Dr. Jan Duffy when you schedule a visit."
+      answer: "Skye Canyon spans 1,000 acres with multiple neighborhoods, each with its own entrance and access setup. Sierra at Skyeview is one neighborhood within the master plan—confirm current community access features with Dr. Jan Duffy when you schedule a visit."
     },
     {
       question: "What amenities are available in Skye Canyon?",
-      answer: "Skye Canyon features a recreation center, fitness center, beautiful parks and walking trails throughout the 1,700-acre community, sports courts and fields, splash pads, and convenient access to neighborhood schools. The community is designed for active living with a focus on work-life balance, well-being, and outdoor recreation."
+      answer: "Skye Canyon features a recreation center, fitness center, beautiful parks and walking trails throughout the 1,000-acre community, sports courts and fields, splash pads, and convenient access to neighborhood schools. The community is designed for active living with a focus on work-life balance, well-being, and outdoor recreation."
     },
     {
       question: "How many homes will be in Skye Canyon when completed?",
@@ -115,15 +115,15 @@ const QA: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Sierra at Skyeview FAQs | Realtor Service When Buying a New Home | Dr. Jan Duffy</title>
-        <meta name="description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston, zip code 89166. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home from buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="Sierra at Skyeview FAQs | Realtor Service" />
+        <title>Sierra at Skyeview FAQs | Dr. Jan Duffy</title>
+        <meta name="description" content="Answers on pricing, HOA, amenities, and buying at Sierra at Skyeview in Skye Canyon, Las Vegas 89166." />
+        <meta property="og:title" content="Sierra at Skyeview FAQs | Dr. Jan Duffy" />
         <meta property="og:description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/qa" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Sierra at Skyeview FAQs | Realtor Service" />
+        <meta name="twitter:title" content="Sierra at Skyeview FAQs | Dr. Jan Duffy" />
         <meta name="twitter:description" content="Get answers to frequently asked questions about Sierra at Skyeview Homes. HOA fees, amenities, pricing, and more. Expert realtor service when buying a new home." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta name="keywords" content="Sierra at Skyeview FAQ, Sierra at Skyeview Homes questions, realtor service when buying a new home, buyer's agent Sierra at Skyeview, HOA fees, Mount Charleston area homes, zip code 89166, Northwest Las Vegas new homes FAQ, Dr. Jan Duffy" />
@@ -196,7 +196,7 @@ const QA: NextPage = () => {
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Frequently Asked Questions
+              Sierra at Skyeview FAQs for Northwest Las Vegas Buyers
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Get answers to the most common questions about <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link>, <Link href="/community" className="text-blue-300 hover:text-blue-200 underline">community amenities</Link>, pricing, and the home buying process with <Link href="/about" className="text-blue-300 hover:text-blue-200 underline">Dr. Jan Duffy</Link>. Explore <Link href="/services" className="text-blue-300 hover:text-blue-200 underline">buyer representation services</Link> and <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new construction homes</Link>.
@@ -289,7 +289,7 @@ const QA: NextPage = () => {
                 Sierra at Skyeview Homes connects Las Vegas home buyers with new construction opportunities in Skye Canyon, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300 mb-4">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

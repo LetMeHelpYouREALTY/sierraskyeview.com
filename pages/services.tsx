@@ -97,10 +97,10 @@ const Services: NextPage = () => {
   return (
     <>
       <Head>
-        <title>New Construction Buyer's Agent Services | Sierra at Skyeview | Dr. Jan Duffy</title>
-        <meta name="description" content="Realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas from buyer's agent Dr. Jan Duffy. Located in Skye Canyon near Mount Charleston, zip code 89166. Expert new home construction guidance, buyer representation, and independent advocacy." />
+        <title>Buyer's Agent Services | Sierra at Skyeview</title>
+        <meta name="description" content="Independent buyer representation for Sierra at Skyeview new construction in Skye Canyon, Las Vegas 89166." />
         <meta name="keywords" content="realtor service when buying a new home, buyer's agent Sierra at Skyeview, new construction realtor, buyer representation Northwest Las Vegas, Skye Canyon realtor, 89166 real estate agent, Mount Charleston area realtor, new home construction guidance" />
-        <meta property="og:title" content="New Construction Buyer's Agent Services | Sierra at Skyeview" />
+        <meta property="og:title" content="Buyer's Agent Services | Sierra at Skyeview" />
         <meta property="og:description" content="Realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas from buyer's agent Dr. Jan Duffy. Located in Skye Canyon near Mount Charleston. Expert new home construction guidance and buyer representation." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:image:width" content="1086" />
@@ -108,7 +108,7 @@ const Services: NextPage = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/services" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Services - Sierra at Skyeview Homes" />
+        <meta name="twitter:title" content="Buyer's Agent Services | Sierra at Skyeview" />
         <meta name="twitter:description" content="Explore Dr. Jan Duffy's new construction services and buyer representation." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/services" />
@@ -219,7 +219,7 @@ const Services: NextPage = () => {
           <div className="max-w-7xl mx-auto px-4">
             <div className="flex flex-col items-center text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Professional Real Estate Services
+              New Construction Buyer&apos;s Agent Services in Skye Canyon
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Expert guidance from Dr. Jan Duffy for all your real estate needs. Specializing in <Link href="/new-build-homes" className="text-blue-300 hover:text-blue-200 underline">new home construction</Link>, buyer representation, and Buyer's Agent services for <Link href="/floor-plans" className="text-blue-300 hover:text-blue-200 underline">Sierra at Skyeview Homes</Link> in <Link href="/community" className="text-blue-300 hover:text-blue-200 underline">Skye Canyon</Link>.
@@ -615,7 +615,7 @@ const Services: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

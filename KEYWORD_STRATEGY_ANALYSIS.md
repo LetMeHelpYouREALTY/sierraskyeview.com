@@ -3,7 +3,7 @@
 ## Current Understanding
 
 **Hierarchy:**
-- **Skye Canyon** = Master-planned community (1,700 acres) - BROAD
+- **Skye Canyon** = Master-planned community (1,000 acres) - BROAD
   - Contains multiple builders/developments
   - More competition
   - Higher search volume

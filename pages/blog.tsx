@@ -61,16 +61,16 @@ const Blog: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Real Estate Blog & Resources | Sierra at Skyeview Homes | Dr. Jan Duffy</title>
-        <meta name="description" content="Expert real estate guides, buyer resources, and neighborhood information for Sierra at Skyeview Homes in Northwest Las Vegas. Learn about new construction, Skye Canyon, and the home buying process from buyer's agent Dr. Jan Duffy." />
+        <title>Buyer Blog | Sierra at Skyeview Homes</title>
+        <meta name="description" content="Guides on new construction, Skye Canyon, and buying at Sierra at Skyeview from Dr. Jan Duffy." />
         <meta name="keywords" content="Las Vegas real estate blog, new construction buyer guide, Skye Canyon neighborhood guide, home buying resources, realtor service when buying a new home, buyer's agent Las Vegas" />
-        <meta property="og:title" content="Real Estate Blog & Resources | Sierra at Skyeview Homes" />
+        <meta property="og:title" content="Buyer Blog | Sierra at Skyeview Homes" />
         <meta property="og:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes. Learn about new construction, Skye Canyon, and the home buying process." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Real Estate Blog & Resources | Sierra at Skyeview" />
+        <meta name="twitter:title" content="Buyer Blog | Sierra at Skyeview Homes" />
         <meta name="twitter:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes in Northwest Las Vegas." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog" />
@@ -244,7 +244,7 @@ const Blog: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300 mb-4">(702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
