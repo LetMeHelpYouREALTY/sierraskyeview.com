@@ -322,7 +322,7 @@ const NewBuildHomes: NextPage = () => {
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 The Sierra at Skyeview Area, located within <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon, Las Vegas</Link>, offers exceptional <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">new build homes</Link> in Skye Canyon's prestigious master-planned community. Explore <Link href="/quick-move-in" className="text-blue-600 hover:text-blue-700 underline">quick move-in homes</Link> and <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link>.
-                <span className="sr-only">Community address: 8925 Vanhoy Creek St., Las Vegas, NV 89166</span>
+                <span className="text-gray-600">8925 Vanhoy Creek St., Las Vegas, NV 89166</span>
               </p>
             </div>
 
@@ -520,7 +520,7 @@ const NewBuildHomes: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300 mb-4">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

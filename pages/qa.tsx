@@ -289,7 +289,7 @@ const QA: NextPage = () => {
                 Sierra at Skyeview Homes connects Las Vegas home buyers with new construction opportunities in Skye Canyon, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300 mb-4">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

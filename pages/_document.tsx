@@ -2,7 +2,10 @@ import Document, { Head, Html, Main, NextScript } from "next/document";
 import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
 import { SKYE_CANYON_PARK_GEO } from "../lib/areaFacts";
 import {
+  AGENT_ID,
+  BUSINESS_ID,
   ORGANIZATION_ID,
+  PERSON_ID,
   REAL_ESTATE_AGENT_ID,
   SITE_URL,
   WEBSITE_ID,
@@ -21,6 +24,25 @@ const ORGANIZATION_SCHEMA = {
     "contactType": "customer service",
     "areaServed": SIERRA_AT_SKYEVIEW_AREA_SERVED,
     "availableLanguage": ["English"]
+  }
+};
+
+/** Stable #business alias for AEO entity graphs (same org node). */
+const BUSINESS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": BUSINESS_ID,
+  "name": "Sierra at Skyeview Homes",
+  "url": SITE_URL,
+  "telephone": "+1-702-903-4687",
+  "parentOrganization": { "@id": ORGANIZATION_ID },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8925 Vanhoy Creek St.",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89166",
+    "addressCountry": "US"
   }
 };
 
@@ -150,6 +172,27 @@ const REAL_ESTATE_AGENT_SCHEMA = {
   }
 };
 
+/** Stable #agent / #person aliases pointing at the same agent entity. */
+const AGENT_ALIAS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "@id": AGENT_ID,
+  "name": "Dr. Jan Duffy",
+  "url": `${SITE_URL}/about`,
+  "mainEntityOfPage": { "@id": REAL_ESTATE_AGENT_ID }
+};
+
+const PERSON_ALIAS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": PERSON_ID,
+  "name": "Dr. Jan Duffy",
+  "url": `${SITE_URL}/about`,
+  "jobTitle": "Buyer's Agent & New Home Construction Specialist",
+  "worksFor": { "@id": ORGANIZATION_ID },
+  "mainEntityOfPage": { "@id": REAL_ESTATE_AGENT_ID }
+};
+
 const PLACE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Place",
@@ -258,11 +301,23 @@ class MyDocument extends Document {
           />
           <script
             type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(BUSINESS_SCHEMA) }}
+          />
+          <script
+            type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_SCHEMA) }}
           />
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(REAL_ESTATE_AGENT_SCHEMA) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(AGENT_ALIAS_SCHEMA) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON_ALIAS_SCHEMA) }}
           />
           <script
             type="application/ld+json"

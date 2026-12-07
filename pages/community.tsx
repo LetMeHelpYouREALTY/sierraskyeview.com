@@ -581,7 +581,7 @@ const Community: NextPage = () => {
                     <div>
                       <h4 className="font-semibold text-gray-900">Address</h4>
                       <p className="text-gray-600">Call for precise directions</p>
-                      <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+                      <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
                     </div>
                   </div>
                   <div className="flex items-start">
@@ -717,7 +717,7 @@ const Community: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
