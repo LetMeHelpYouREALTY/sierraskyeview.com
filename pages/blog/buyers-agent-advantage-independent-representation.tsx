@@ -11,13 +11,13 @@ const BlogPost: NextPage = () => {
       <Head>
         <title>Buyer's Agent Advantage | Sierra at Skyeview</title>
         <meta name="description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests, negotiates on your behalf, and provides expert guidance." />
-        <meta property="og:title" content="The Buyer's Agent Advantage: Why You Need Independent Representation" />
+        <meta property="og:title" content="Buyer's Agent Advantage | Sierra at Skyeview" />
         <meta property="og:description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/buyers-agent-advantage-independent-representation" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="The Buyer's Agent Advantage: Why You Need Independent Representation" />
+        <meta name="twitter:title" content="Buyer's Agent Advantage | Sierra at Skyeview" />
         <meta name="twitter:description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/buyers-agent-advantage-independent-representation" />

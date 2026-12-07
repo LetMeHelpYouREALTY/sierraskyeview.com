@@ -10,13 +10,13 @@ const BlogPost: NextPage = () => {
       <Head>
         <title>New Construction vs Resale | Buyer Guide</title>
         <meta name="description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget. Expert guidance from buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="New Construction vs. Resale: Which is Right for You?" />
+        <meta property="og:title" content="New Construction vs Resale | Buyer Guide" />
         <meta property="og:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="New Construction vs. Resale: Which is Right for You?" />
+        <meta name="twitter:title" content="New Construction vs Resale | Buyer Guide" />
         <meta name="twitter:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" />

@@ -61,13 +61,13 @@ const NewBuildHomes: NextPage = () => {
       <Head>
         <title>New Construction Homes | Sierra at Skyeview</title>
         <meta name="description" content="New build homes at Sierra at Skyeview in Skye Canyon, Las Vegas 89166. Compare plans with buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="Sierra at Skyeview New Construction Homes | New Build Homes" />
+        <meta property="og:title" content="New Construction Homes | Sierra at Skyeview" />
         <meta property="og:description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. New build homes with custom options. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/new-build-homes" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Sierra at Skyeview New Construction Homes" />
+        <meta name="twitter:title" content="New Construction Homes | Sierra at Skyeview" />
         <meta name="twitter:description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. New build homes with custom options." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta name="keywords" content="Sierra at Skyeview new construction, Sierra at Skyeview new build homes, Sierra at Skyeview Homes new construction, realtor service when buying a new home, Sierra at Skyeview 89166, Northwest Las Vegas new construction, homes near Mount Charleston, zip code 89166" />

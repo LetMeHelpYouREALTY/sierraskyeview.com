@@ -64,13 +64,13 @@ const Blog: NextPage = () => {
         <title>Buyer Blog | Sierra at Skyeview Homes</title>
         <meta name="description" content="Guides on new construction, Skye Canyon, and buying at Sierra at Skyeview from Dr. Jan Duffy." />
         <meta name="keywords" content="Las Vegas real estate blog, new construction buyer guide, Skye Canyon neighborhood guide, home buying resources, realtor service when buying a new home, buyer's agent Las Vegas" />
-        <meta property="og:title" content="Real Estate Blog & Resources | Sierra at Skyeview Homes" />
+        <meta property="og:title" content="Buyer Blog | Sierra at Skyeview Homes" />
         <meta property="og:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes. Learn about new construction, Skye Canyon, and the home buying process." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Real Estate Blog & Resources | Sierra at Skyeview" />
+        <meta name="twitter:title" content="Buyer Blog | Sierra at Skyeview Homes" />
         <meta name="twitter:description" content="Expert real estate guides and buyer resources for Sierra at Skyeview Homes in Northwest Las Vegas." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog" />

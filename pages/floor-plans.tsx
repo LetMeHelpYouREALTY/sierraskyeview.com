@@ -10,13 +10,13 @@ const FloorPlans: NextPage = () => {
       <Head>
         <title>Floor Plans | Sierra at Skyeview Homes 89166</title>
         <meta name="description" content="Compare Sierra at Skyeview floor plans and available homes in Skye Canyon, Las Vegas 89166, with Dr. Jan Duffy." />
-        <meta property="og:title" content="Sierra at Skyeview Floor Plans | Available Homes | Northwest Las Vegas" />
+        <meta property="og:title" content="Floor Plans | Sierra at Skyeview Homes 89166" />
         <meta property="og:description" content="Browse Sierra at Skyeview Homes floor plans and available homes. Located in Skye Canyon near Mount Charleston. View floor plans, quick move-in homes, pricing, and real-time availability. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/floor-plans" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Sierra at Skyeview Floor Plans | Available Homes" />
+        <meta name="twitter:title" content="Floor Plans | Sierra at Skyeview Homes 89166" />
         <meta name="twitter:description" content="Browse Sierra at Skyeview Homes floor plans and available homes in Skye Canyon, Northwest Las Vegas. View all floor plans, pricing, and real-time availability." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/floor-plans" />

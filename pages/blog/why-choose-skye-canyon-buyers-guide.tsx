@@ -10,13 +10,13 @@ const BlogPost: NextPage = () => {
       <Head>
         <title>Why Choose Skye Canyon | Buyer's Guide</title>
         <meta name="description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, elevation benefits, and lifestyle advantages from buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas" />
+        <meta property="og:title" content="Why Choose Skye Canyon | Buyer's Guide" />
         <meta property="og:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/why-choose-skye-canyon-buyers-guide" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas" />
+        <meta name="twitter:title" content="Why Choose Skye Canyon | Buyer's Guide" />
         <meta name="twitter:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/why-choose-skye-canyon-buyers-guide" />

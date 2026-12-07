@@ -10,13 +10,13 @@ const BlogPost: NextPage = () => {
       <Head>
         <title>HOA Fees Guide | Sierra at Skyeview</title>
         <meta name="description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, what to expect, and how to budget for HOA costs." />
-        <meta property="og:title" content="Understanding HOA Fees: What to Know Before Buying" />
+        <meta property="og:title" content="HOA Fees Guide | Sierra at Skyeview" />
         <meta property="og:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Understanding HOA Fees: What to Know Before Buying" />
+        <meta name="twitter:title" content="HOA Fees Guide | Sierra at Skyeview" />
         <meta name="twitter:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" />
