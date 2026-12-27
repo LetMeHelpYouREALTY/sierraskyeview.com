@@ -87,27 +87,35 @@ const Model1602: NextPage = () => {
             })
           }}
         />
-        {/* Product Schema for SEO */}
+        {/* RealEstateListing schema: homes are not retail products */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Product",
+              "@type": "RealEstateListing",
               "name": "1,602 sq ft Homes at Sierra at Skyeview",
               "description": "New construction 1,602 sq ft homes for sale at Sierra at Skyeview in Skye Canyon, Northwest Las Vegas. 3 bedrooms, 2.5 bathrooms, starting at $421,990 (Century Communities pricing as of October 26, 2026; subject to change).",
               "image": "https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg",
               "url": "https://www.sierraskyeview.com/model-1602",
-              "brand": {
-                "@type": "Brand",
-                "name": "Sierra at Skyeview"
-              },
               "offers": {
-                "@type": "AggregateOffer",
+                "@type": "Offer",
+                "businessFunction": "http://purl.org/goodrelations/v1#Sell",
                 "priceCurrency": "USD",
-                "lowPrice": "421990",
+                "price": "421990",
                 "availability": "https://schema.org/InStock",
-                "seller": CENTURY_COMMUNITIES_SELLER
+                "seller": CENTURY_COMMUNITIES_SELLER,
+                "itemOffered": {
+                  "@type": "SingleFamilyResidence",
+                  "name": "Sierra at Skyeview Residence 1602",
+                  "floorSize": {
+                    "@type": "QuantitativeValue",
+                    "value": 1602,
+                    "unitCode": "FTK"
+                  },
+                  "numberOfBedrooms": 3,
+                  "numberOfBathroomsTotal": 2.5
+                }
               }
             })
           }}
