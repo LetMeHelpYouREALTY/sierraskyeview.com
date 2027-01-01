@@ -8,15 +8,15 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>New Construction vs. Resale: Which is Right for You? | Sierra at Skyeview Blog</title>
+        <title>New Construction vs Resale | Buyer Guide</title>
         <meta name="description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget. Expert guidance from buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="New Construction vs. Resale: Which is Right for You?" />
+        <meta property="og:title" content="New Construction vs Resale | Buyer Guide" />
         <meta property="og:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="New Construction vs. Resale: Which is Right for You?" />
+        <meta name="twitter:title" content="New Construction vs Resale | Buyer Guide" />
         <meta name="twitter:description" content="Compare the benefits of new construction homes versus resale properties. Learn which option best fits your needs, timeline, and budget." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-living-room-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/new-construction-vs-resale-which-right-for-you" />
@@ -50,7 +50,7 @@ const BlogPost: NextPage = () => {
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-12-04"
+              "dateModified": "2026-12-07"
             })
           }}
         />
@@ -396,7 +396,8 @@ const BlogPost: NextPage = () => {
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
-              <div className="flex items-center justify-center gap-4">
+              <div className="flex flex-col items-center text-center gap-2 px-4">
+                <p className="text-gray-400">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
               </div>
               <div className="flex items-center justify-center gap-2">

@@ -59,15 +59,15 @@ const NewBuildHomes: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Sierra at Skyeview New Construction Homes | New Build Homes | Northwest Las Vegas 89166</title>
-        <meta name="description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston, zip code 89166. New build homes with custom options. Realtor service when buying a new home from expert buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="Sierra at Skyeview New Construction Homes | New Build Homes" />
+        <title>New Construction Homes | Sierra at Skyeview</title>
+        <meta name="description" content="New build homes at Sierra at Skyeview in Skye Canyon, Las Vegas 89166. Compare plans with buyer's agent Dr. Jan Duffy." />
+        <meta property="og:title" content="New Construction Homes | Sierra at Skyeview" />
         <meta property="og:description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. New build homes with custom options. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/new-build-homes" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Sierra at Skyeview New Construction Homes" />
+        <meta name="twitter:title" content="New Construction Homes | Sierra at Skyeview" />
         <meta name="twitter:description" content="Sierra at Skyeview new construction homes for sale in Northwest Las Vegas. New build homes with custom options." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta name="keywords" content="Sierra at Skyeview new construction, Sierra at Skyeview new build homes, Sierra at Skyeview Homes new construction, realtor service when buying a new home, Sierra at Skyeview 89166, Northwest Las Vegas new construction, homes near Mount Charleston, zip code 89166" />
@@ -322,7 +322,7 @@ const NewBuildHomes: NextPage = () => {
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 The Sierra at Skyeview Area, located within <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon, Las Vegas</Link>, offers exceptional <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">new build homes</Link> in Skye Canyon's prestigious master-planned community. Explore <Link href="/quick-move-in" className="text-blue-600 hover:text-blue-700 underline">quick move-in homes</Link> and <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link>.
-                <span className="sr-only">Community address: 8925 Vanhoy Creek St., Las Vegas, NV 89166</span>
+                <span className="text-gray-600">8925 Vanhoy Creek St., Las Vegas, NV 89166</span>
               </p>
             </div>
 
@@ -330,7 +330,7 @@ const NewBuildHomes: NextPage = () => {
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Skye Canyon Master-Planned Community</h3>
                 <p className="text-gray-600 mb-4">
-                  The Sierra at Skyeview Area is part of <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon's 1,700-acre master-planned community</Link>, offering residents access to world-class amenities, beautiful mountain views, and a vibrant community lifestyle that's unmatched in the Las Vegas Valley.
+                  The Sierra at Skyeview Area is part of <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon's 1,000-acre master-planned community</Link>, offering residents access to world-class amenities, beautiful mountain views, and a vibrant community lifestyle that's unmatched in the Las Vegas Valley.
                 </p>
                 <p className="text-gray-600 mb-6">
                   Sierra at Skyeview Area features parks, trails, recreational facilities, neighborhood schools, and a stunning central clubhouse. Residents enjoy a perfect balance of suburban tranquility and urban convenience, with easy access to shopping, dining, and entertainment throughout Las Vegas. Learn more about <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon community amenities</Link> and <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">available homes</Link>.
@@ -520,7 +520,7 @@ const NewBuildHomes: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300 mb-4">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

@@ -186,7 +186,7 @@ const QuickMoveIn: NextPage = () => {
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 Explore these carefully selected homes available for quick move-in in the <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Sierra at Skyeview Area in Skye Canyon</Link>. Each home features premium finishes, smart home technology, and access to world-class <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">community amenities</Link>. Learn more about <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link> and <Link href="/new-build-homes" className="text-blue-600 hover:text-blue-700 underline">new construction homes</Link>.
-                <span className="sr-only">Community address: 8925 Vanhoy Creek St., Las Vegas, NV 89166</span>
+                <span className="text-gray-600">8925 Vanhoy Creek St., Las Vegas, NV 89166</span>
               </p>
             </div>
 
@@ -334,7 +334,7 @@ const QuickMoveIn: NextPage = () => {
                     <div className="text-2xl mr-4">🏞️</div>
                     <div>
                       <h4 className="text-lg font-semibold mb-2">Skye Canyon Master-Planned Community</h4>
-                      <p className="text-gray-300">Part of a 1,700-acre master-planned community with parks, trails, recreational facilities, and neighborhood schools.</p>
+                      <p className="text-gray-300">Part of a 1,000-acre master-planned community with parks, trails, recreational facilities, and neighborhood schools.</p>
                     </div>
                   </div>
                   <div className="flex items-start">
@@ -490,7 +490,7 @@ const QuickMoveIn: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

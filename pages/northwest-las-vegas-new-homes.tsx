@@ -126,6 +126,14 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
         <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center">
+              <Image
+                src="/9026-rimerton-street-exterior.jpg"
+                alt="Northwest Las Vegas new construction at Sierra at Skyeview in Skye Canyon 89166"
+                width={1200}
+                height={600}
+                className="w-full max-w-4xl mx-auto h-56 md:h-72 object-cover rounded-lg shadow-lg mb-8"
+                priority
+              />
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Northwest Las Vegas New Homes | Sierra at Skyeview Skye Canyon
               </h1>
@@ -173,7 +181,7 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
                 Master-Planned Communities in Northwest Las Vegas
               </h3>
               <p className="text-lg text-gray-700 mb-6">
-                Northwest Las Vegas is home to some of the region's finest master-planned communities, including Skye Canyon where Sierra at Skyeview Homes is located. These communities offer comprehensive amenities including parks, trails, recreational facilities, neighborhood schools, and social programming. The master-planned approach ensures thoughtful development, quality infrastructure, and long-term value appreciation. Skye Canyon, a 1,700-acre master-planned community, exemplifies this approach with its commitment to preserving natural beauty while providing modern conveniences.
+                Northwest Las Vegas is home to some of the region's finest master-planned communities, including Skye Canyon where Sierra at Skyeview Homes is located. These communities offer comprehensive amenities including parks, trails, recreational facilities, neighborhood schools, and social programming. The master-planned approach ensures thoughtful development, quality infrastructure, and long-term value appreciation. Skye Canyon, a 1,000-acre master-planned community, exemplifies this approach with its commitment to preserving natural beauty while providing modern conveniences.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">
@@ -223,7 +231,7 @@ const NorthwestLasVegasNewHomes: NextPage = () => {
                 Skye Canyon Community: Northwest Las Vegas's Premier Master-Planned Community
               </h3>
               <p className="text-lg text-gray-700 mb-6">
-                Skye Canyon, where Sierra at Skyeview Homes is located, represents Northwest Las Vegas's commitment to master-planned community excellence. This 1,700-acre community features comprehensive amenities including parks, walking trails, recreational facilities, neighborhood schools, and a central clubhouse. The community is designed to enhance the natural beauty of the area while providing modern conveniences, social opportunities, and a strong sense of community. This master-planned approach ensures long-term value and quality of life for residents.
+                Skye Canyon, where Sierra at Skyeview Homes is located, represents Northwest Las Vegas's commitment to master-planned community excellence. This 1,000-acre community features comprehensive amenities including parks, walking trails, recreational facilities, neighborhood schools, and a central clubhouse. The community is designed to enhance the natural beauty of the area while providing modern conveniences, social opportunities, and a strong sense of community. This master-planned approach ensures long-term value and quality of life for residents.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">

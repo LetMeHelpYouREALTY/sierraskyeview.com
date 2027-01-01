@@ -8,15 +8,15 @@ const FloorPlans: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Sierra at Skyeview Floor Plans | Available Homes | Northwest Las Vegas 89166</title>
-        <meta name="description" content="Browse Sierra at Skyeview Homes floor plans and available homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston, zip code 89166. View all floor plans, quick move-in homes, pricing, and availability. Realtor service when buying a new home from Dr. Jan Duffy." />
-        <meta property="og:title" content="Sierra at Skyeview Floor Plans | Available Homes | Northwest Las Vegas" />
+        <title>Floor Plans | Sierra at Skyeview Homes 89166</title>
+        <meta name="description" content="Compare Sierra at Skyeview floor plans and available homes in Skye Canyon, Las Vegas 89166, with Dr. Jan Duffy." />
+        <meta property="og:title" content="Floor Plans | Sierra at Skyeview Homes 89166" />
         <meta property="og:description" content="Browse Sierra at Skyeview Homes floor plans and available homes. Located in Skye Canyon near Mount Charleston. View floor plans, quick move-in homes, pricing, and real-time availability. Expert realtor service when buying a new home." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/floor-plans" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Sierra at Skyeview Floor Plans | Available Homes" />
+        <meta name="twitter:title" content="Floor Plans | Sierra at Skyeview Homes 89166" />
         <meta name="twitter:description" content="Browse Sierra at Skyeview Homes floor plans and available homes in Skye Canyon, Northwest Las Vegas. View all floor plans, pricing, and real-time availability." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/floor-plans" />
@@ -263,7 +263,7 @@ const FloorPlans: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

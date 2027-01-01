@@ -9,7 +9,7 @@ import { HomesForSaleNearYou, MeetDrJan, QABlock } from "../components/standard"
 const CONTACT_QA = [
   {
     q: "How can I contact Dr. Jan Duffy for buyer representation at Sierra at Skyeview?",
-    a: "Call or text Dr. Jan Duffy directly at (702) 903-4687, email DrDuffy@SierraSkyeview.com, or book a consultation online. Office hours are Monday through Friday 9:00 AM to 6:00 PM, Saturday 10:00 AM to 4:00 PM, and Sunday 12:00 PM to 4:00 PM.",
+    a: "Call or text Dr. Jan Duffy directly at (702) 903-4687, email DrDuffy@SierraSkyeview.com, or book a consultation online. Office hours are Monday through Sunday, 10:00 AM to 6:00 PM.",
   },
   {
     q: "Where is the Sierra at Skyeview neighborhood located?",
@@ -71,10 +71,10 @@ const Contact: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Contact Realtor Service When Buying a New Home | Sierra at Skyeview | Dr. Jan Duffy</title>
-        <meta name="description" content="Contact realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston, zip code 89166. Buyer's agent Dr. Jan Duffy provides expert real estate guidance. Call (702) 903-4687 or email DrDuffy@SierraSkyeview.com." />
+        <title>Contact Dr. Jan Duffy | Sierra at Skyeview</title>
+        <meta name="description" content="Call (702) 903-4687 or book a tour for Sierra at Skyeview in Skye Canyon, Las Vegas 89166 with Dr. Jan Duffy." />
         <meta name="keywords" content="contact Dr. Jan Duffy, realtor service when buying a new home, Sierra at Skyeview contact, buyer's agent contact, Skye Canyon realtor contact, Northwest Las Vegas real estate agent, 89166 realtor phone" />
-        <meta property="og:title" content="Contact Realtor Service When Buying a New Home | Sierra at Skyeview" />
+        <meta property="og:title" content="Contact Dr. Jan Duffy | Sierra at Skyeview" />
         <meta property="og:description" content="Contact realtor service when buying a new home at Sierra at Skyeview Homes in Northwest Las Vegas. Located in Skye Canyon near Mount Charleston. Buyer's agent Dr. Jan Duffy provides expert real estate guidance." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <meta property="og:image:width" content="1086" />
@@ -82,7 +82,7 @@ const Contact: NextPage = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.sierraskyeview.com/contact" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Contact Dr. Jan Duffy - Sierra at Skyeview Homes" />
+        <meta name="twitter:title" content="Contact Dr. Jan Duffy | Sierra at Skyeview" />
         <meta name="twitter:description" content="Call or email Dr. Jan Duffy for Sierra at Skyeview Homes buyer representation." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-street-exterior.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/contact" />
@@ -209,7 +209,7 @@ const Contact: NextPage = () => {
                 Office Hours and Availability
               </h3>
               <p className="text-lg text-gray-700 mb-6">
-                Dr. Jan Duffy is available to provide realtor service when buying a new home Monday through Friday from 9:00 AM to 6:00 PM, Saturday from 10:00 AM to 4:00 PM, and Sunday from 12:00 PM to 4:00 PM. She understands that buying a new home is a significant decision, and she's committed to being available when you need her. Whether you prefer to call, email, or schedule an in-person meeting, Dr. Jan is ready to help you with your Sierra at Skyeview Homes purchase in Skye Canyon, Northwest Las Vegas.
+                Dr. Jan Duffy is available to provide realtor service when buying a new home Monday through Sunday, 10:00 AM to 6:00 PM. She understands that buying a new home is a significant decision, and she&apos;s committed to being available when you need her. Whether you prefer to call, email, or schedule an in-person meeting, Dr. Jan is ready to help you with your Sierra at Skyeview Homes purchase in Skye Canyon, Northwest Las Vegas.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">
@@ -366,8 +366,29 @@ const Contact: NextPage = () => {
                     <div className="text-2xl mr-4">📍</div>
                     <div>
                       <h3 className="text-xl font-semibold text-gray-900 mb-2">Address</h3>
-                      <p className="text-gray-600">Call for location details</p>
-                      <p className="sr-only">Sierra Skyeview Sales Office, 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+                      <p className="text-gray-600">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+                      <div className="mt-3 flex flex-wrap gap-3">
+                        <a
+                          href="tel:7029034687"
+                          className="inline-flex items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700"
+                        >
+                          Call
+                        </a>
+                        <a
+                          href="https://www.google.com/maps/dir/?api=1&destination=8925+Vanhoy+Creek+St,+Las+Vegas,+NV+89166"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center rounded-lg border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50"
+                        >
+                          Directions
+                        </a>
+                        <a
+                          href="https://www.sierraskyeview.com/reviews"
+                          className="inline-flex items-center rounded-lg border border-stone-300 px-4 py-2 text-sm font-semibold text-stone-800 hover:bg-stone-50"
+                        >
+                          View Reviews
+                        </a>
+                      </div>
                     </div>
                   </div>
 
@@ -420,13 +441,13 @@ const Contact: NextPage = () => {
                 Visit Sierra at Skyeview Homes
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Located in beautiful <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon's 1,700-acre master-planned community</Link>, the <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">Sierra at Skyeview Area</Link> offers easy access to all that Las Vegas has to offer. Explore <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link> and <Link href="/about" className="text-blue-600 hover:text-blue-700 underline">learn more about Dr. Jan Duffy</Link>.
+                Located in beautiful <Link href="/community" className="text-blue-600 hover:text-blue-700 underline">Skye Canyon's 1,000-acre master-planned community</Link>, the <Link href="/floor-plans" className="text-blue-600 hover:text-blue-700 underline">Sierra at Skyeview Area</Link> offers easy access to all that Las Vegas has to offer. Explore <Link href="/services" className="text-blue-600 hover:text-blue-700 underline">buyer representation services</Link> and <Link href="/about" className="text-blue-600 hover:text-blue-700 underline">learn more about Dr. Jan Duffy</Link>.
               </p>
             </div>
 
             <div className="rounded-lg overflow-hidden shadow-lg">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3221.2!2d-115.2848!3d36.2565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzYuMjU2NSAtMTE1LjI4NDg!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                src="https://maps.google.com/maps?q=8925+Vanhoy+Creek+St,+Las+Vegas,+NV+89166&z=15&output=embed"
                 width="100%"
                 height="450"
                 style={{ border: 0 }}
@@ -438,7 +459,7 @@ const Contact: NextPage = () => {
               ></iframe>
               <div className="bg-white p-4 text-center border-t border-gray-200">
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Skye+Canyon+Las+Vegas+NV+89166"
+                  href="https://www.google.com/maps/dir/?api=1&destination=8925+Vanhoy+Creek+St,+Las+Vegas,+NV+89166"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold"
@@ -486,7 +507,7 @@ const Contact: NextPage = () => {
                 The Sierra at Skyeview Area, located within Skye Canyon, connects Las Vegas home buyers with new construction opportunities, guided by Buyer's Agent Dr. Jan Duffy.
               </p>
               <p className="text-gray-300">Call to schedule: (702) 903-4687</p>
-              <p className="sr-only">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
+              <p className="text-gray-300">8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
             </div>
             <div>
               <h4 className="text-lg font-semibold mb-4">Quick Links</h4>

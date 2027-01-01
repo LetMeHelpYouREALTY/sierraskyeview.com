@@ -30,9 +30,9 @@ export const COMMUNITY_FACTS = {
   salesAddress: "8925 Vanhoy Creek St., Las Vegas, NV 89166",
   masterPlanAddress: "10111 W. Skye Canyon Park Drive, Las Vegas, NV 89166",
   highwayAccess: "U.S. Highway 95 and Skye Canyon Park Drive",
-  acreageLabel: "1,700-acre master-planned community",
+  acreageLabel: "1,000-acre master-planned community",
   acreageNote:
-    "Century Communities describes Skye Canyon as about 1,700 acres; the community facts page also lists a 1,000-acre figure—confirm current marketing language with the developer when citing acreage.",
+    "Skye Canyon Facts lists 1,000 acres at U.S. 95 and Skye Canyon Park Drive, planned for 6,500 homes (skyecanyon.com/facts, retrieved 2026-11-20).",
   elevationLabel: "3,000+ ft elevation",
   mountCharlestonDrive: "about 30 minutes via State Route 157 (~21.6 miles)",
   stripDrive: "about 22–30 minutes to the Las Vegas Strip (traffic-dependent)",

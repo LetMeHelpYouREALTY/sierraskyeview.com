@@ -9,15 +9,15 @@ const BlogPost: NextPage = () => {
     <>
       {/* @ts-expect-error - Head component children are implicit in Next.js */}
       <Head>
-        <title>The Buyer's Agent Advantage: Why You Need Independent Representation | Sierra at Skyeview Blog</title>
+        <title>Buyer's Agent Advantage | Sierra at Skyeview</title>
         <meta name="description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests, negotiates on your behalf, and provides expert guidance." />
-        <meta property="og:title" content="The Buyer's Agent Advantage: Why You Need Independent Representation" />
+        <meta property="og:title" content="Buyer's Agent Advantage | Sierra at Skyeview" />
         <meta property="og:description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/buyers-agent-advantage-independent-representation" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="The Buyer's Agent Advantage: Why You Need Independent Representation" />
+        <meta name="twitter:title" content="Buyer's Agent Advantage | Sierra at Skyeview" />
         <meta name="twitter:description" content="Learn why having an independent buyer's agent is crucial when purchasing new construction. Discover how Dr. Jan Duffy protects your interests." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-master-bedroom-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/buyers-agent-advantage-independent-representation" />
@@ -51,7 +51,7 @@ const BlogPost: NextPage = () => {
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-12-04"
+              "dateModified": "2026-12-07"
             })
           }}
         />
@@ -389,7 +389,8 @@ const BlogPost: NextPage = () => {
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
-              <div className="flex items-center justify-center gap-4">
+              <div className="flex flex-col items-center text-center gap-2 px-4">
+                <p className="text-gray-400">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
               </div>
               <div className="flex items-center justify-center gap-2">

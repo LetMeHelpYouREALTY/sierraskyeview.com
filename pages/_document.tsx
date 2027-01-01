@@ -2,8 +2,10 @@ import Document, { Head, Html, Main, NextScript } from "next/document";
 import { SIERRA_AT_SKYEVIEW_AREA_SERVED } from "../lib/sierraAreaServed";
 import { SKYE_CANYON_PARK_GEO } from "../lib/areaFacts";
 import {
+  AGENT_ID,
+  BHHS_ORGANIZATION_ID,
+  BUSINESS_ID,
   ORGANIZATION_ID,
-  REAL_ESTATE_AGENT_ID,
   SITE_URL,
   WEBSITE_ID,
 } from "../lib/schemaIds";
@@ -24,6 +26,42 @@ const ORGANIZATION_SCHEMA = {
   }
 };
 
+/** Brokerage NAP for GBP/footer alignment (visible BHHS Nevada Properties). */
+const BHHS_ORGANIZATION_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": BHHS_ORGANIZATION_ID,
+  "name": "Berkshire Hathaway HomeServices Nevada Properties",
+  "url": "https://www.bhhsnv.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8925 Vanhoy Creek St.",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89166",
+    "addressCountry": "US"
+  }
+};
+
+/** Stable #business alias for AEO entity graphs (same org node). */
+const BUSINESS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": BUSINESS_ID,
+  "name": "Sierra at Skyeview Homes",
+  "url": SITE_URL,
+  "telephone": "+1-702-903-4687",
+  "parentOrganization": { "@id": ORGANIZATION_ID },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8925 Vanhoy Creek St.",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89166",
+    "addressCountry": "US"
+  }
+};
+
 const WEBSITE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -35,15 +73,19 @@ const WEBSITE_SCHEMA = {
 
 const REAL_ESTATE_AGENT_SCHEMA = {
   "@context": "https://schema.org",
-  "@type": ["RealEstateAgent", "LocalBusiness"],
-  "@id": REAL_ESTATE_AGENT_ID,
+  "@type": ["RealEstateAgent", "LocalBusiness", "Person"],
+  "@id": AGENT_ID,
   "name": "Dr. Jan Duffy",
   "description":
     "Buyer's agent for Sierra at Skyeview new construction homes in Skye Canyon, Northwest Las Vegas.",
   "image": `${SITE_URL}/dr-jan-duffy-headshot.jpg`,
   "jobTitle": "Buyer's Agent & New Home Construction Specialist",
   "url": `${SITE_URL}/about`,
-  "worksFor": { "@id": ORGANIZATION_ID },
+  "worksFor": [
+    { "@id": ORGANIZATION_ID },
+    { "@id": BHHS_ORGANIZATION_ID }
+  ],
+  "memberOf": { "@id": BHHS_ORGANIZATION_ID },
   "telephone": "+1-702-903-4687",
   "email": "DrDuffy@SierraSkyeview.com",
   "address": {
@@ -255,6 +297,14 @@ class MyDocument extends Document {
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_SCHEMA) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(BHHS_ORGANIZATION_SCHEMA) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(BUSINESS_SCHEMA) }}
           />
           <script
             type="application/ld+json"

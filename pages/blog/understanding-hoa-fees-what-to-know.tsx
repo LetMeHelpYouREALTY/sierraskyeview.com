@@ -8,15 +8,15 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Understanding HOA Fees: What to Know Before Buying | Sierra at Skyeview Blog</title>
+        <title>HOA Fees Guide | Sierra at Skyeview</title>
         <meta name="description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, what to expect, and how to budget for HOA costs." />
-        <meta property="og:title" content="Understanding HOA Fees: What to Know Before Buying" />
+        <meta property="og:title" content="HOA Fees Guide | Sierra at Skyeview" />
         <meta property="og:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Understanding HOA Fees: What to Know Before Buying" />
+        <meta name="twitter:title" content="HOA Fees Guide | Sierra at Skyeview" />
         <meta name="twitter:description" content="A comprehensive guide to HOA fees at Sierra at Skyeview Homes and Skye Canyon. Learn what's included, how fees are determined, and what to expect." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-kitchen-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/understanding-hoa-fees-what-to-know" />
@@ -50,7 +50,7 @@ const BlogPost: NextPage = () => {
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-12-04"
+              "dateModified": "2026-12-07"
             })
           }}
         />
@@ -317,7 +317,8 @@ const BlogPost: NextPage = () => {
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
-              <div className="flex items-center justify-center gap-4">
+              <div className="flex flex-col items-center text-center gap-2 px-4">
+                <p className="text-gray-400">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
               </div>
               <div className="flex items-center justify-center gap-2">

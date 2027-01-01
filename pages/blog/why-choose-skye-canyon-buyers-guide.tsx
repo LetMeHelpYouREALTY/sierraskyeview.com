@@ -8,15 +8,15 @@ const BlogPost: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas | Sierra at Skyeview Blog</title>
+        <title>Why Choose Skye Canyon | Buyer's Guide</title>
         <meta name="description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, elevation benefits, and lifestyle advantages from buyer's agent Dr. Jan Duffy." />
-        <meta property="og:title" content="Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas" />
+        <meta property="og:title" content="Why Choose Skye Canyon | Buyer's Guide" />
         <meta property="og:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />
         <meta property="og:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://www.sierraskyeview.com/blog/why-choose-skye-canyon-buyers-guide" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Why Choose Skye Canyon: A Buyer's Guide to Northwest Las Vegas" />
+        <meta name="twitter:title" content="Why Choose Skye Canyon | Buyer's Guide" />
         <meta name="twitter:description" content="Discover why Skye Canyon is one of Las Vegas's most desirable master-planned communities. Learn about amenities, location, and lifestyle benefits." />
         <meta name="twitter:image" content="https://www.sierraskyeview.com/9026-rimerton-neighborhood-real.jpg" />
         <link rel="canonical" href="https://www.sierraskyeview.com/blog/why-choose-skye-canyon-buyers-guide" />
@@ -50,7 +50,7 @@ const BlogPost: NextPage = () => {
                 }
               },
               "datePublished": "2025-01-27",
-              "dateModified": "2026-12-04"
+              "dateModified": "2026-12-07"
             })
           }}
         />
@@ -142,7 +142,7 @@ const BlogPost: NextPage = () => {
               Master-Planned Community Excellence
             </h2>
             <p className="text-white mb-4">
-              Skye Canyon spans 1,700 acres of thoughtfully designed living space. This isn't just a collection of homes—it's a carefully planned community where every detail has been considered to enhance residents' quality of life. The master plan includes:
+              Skye Canyon spans 1,000 acres of thoughtfully designed living space. This isn't just a collection of homes—it's a carefully planned community where every detail has been considered to enhance residents' quality of life. The master plan includes:
             </p>
             <ul className="list-disc pl-6 mb-4 text-white space-y-2">
               <li><strong>Stunning Central Clubhouse:</strong> A beautiful clubhouse serving as the heart of community life</li>
@@ -214,7 +214,7 @@ const BlogPost: NextPage = () => {
               Skye Canyon appeals to a diverse range of buyers:
             </p>
             <ul className="list-disc pl-6 mb-4 text-white space-y-2">
-              <li><strong>Outdoor lifestyle:</strong> Parks, trails, and recreation centers across the 1,700-acre master plan</li>
+              <li><strong>Outdoor lifestyle:</strong> Parks, trails, and recreation centers across the 1,000-acre master plan</li>
               <li><strong>Commuters:</strong> U.S. 95 access toward the rest of Las Vegas</li>
               <li><strong>Outdoor Enthusiasts:</strong> Proximity to Mount Charleston and extensive trail system</li>
               <li><strong>New construction:</strong> Current builder collections with modern features</li>
@@ -285,7 +285,8 @@ const BlogPost: NextPage = () => {
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2026 Sierra Skyeview | Homes by Dr Jan Duffy. All rights reserved.</p>
             <div className="flex flex-col items-center gap-4 mt-4">
-              <div className="flex items-center justify-center gap-4">
+              <div className="flex flex-col items-center text-center gap-2 px-4">
+                <p className="text-gray-400">Dr. Jan Duffy · (702) 903-4687 · 8925 Vanhoy Creek St., Las Vegas, NV 89166</p>
                 <p className="text-gray-400">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
               </div>
               <div className="flex items-center justify-center gap-2">
